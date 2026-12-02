@@ -4,5 +4,6 @@ __pycache__/
 outputs/.mplcache/
 .venv/
 venv/
+~$*
 .DS_Store
 Thumbs.db

@@ -2,9 +2,11 @@
 
 Repositori eksperimen penelitian digital image watermarking yang mengembangkan metode Least Significant Bit (LSB) dengan penambahan pengkodean koreksi kesalahan **Hamming Code (7,4)** sebelum penyisipan bit watermark.
 
-## Referensi Utama
+## Referensi
 
-* Intan Setiawati, M. Thoni Hermanto, dan EIH. Ujianto, *"Implementation Of Digital Watermarking On Images Using The Least Significant Bit Method"*, International Journal of Engineering, Technology and Natural Sciences, Vol. 5 No. 1, 2023.
+* **Referensi Utama (Baseline):** Intan Setiawati, M. Thoni Hermanto, dan EIH. Ujianto, *"Implementation Of Digital Watermarking On Images Using The Least Significant Bit Method"*, International Journal of Engineering, Technology and Natural Sciences, Vol. 5 No. 1, 2023.
+* **Alur Hamming (7,4) + LSB:** R. J. Mstafa dan K. M. Elleithy, *"A Highly Secure Video Steganography using Hamming Code (7, 4)"*, Proc. IEEE LISAT, 2014.
+* **Koreksi Error Data Ekstraksi:** S. N. V. J. D. Kosuru, A. Pradhan, K. A. Basith, R. Sonar, dan G. Swain, *"Digital Image Steganography With Error Correction on Extracted Data"*, IEEE Access, Vol. 11, 2023.
 
 ## Alur Metode
 
@@ -26,6 +28,7 @@ Repositori eksperimen penelitian digital image watermarking yang mengembangkan m
 * `watermark_lab.py` — Implementasi Hamming (7,4), LSB embedding/extraction, metrik evaluasi (`MSE`, `PSNR`, `SSIM`, `BER`, `NC`), dan simulasi serangan (*bit-flip*, *salt & pepper*, *Gaussian noise*, *JPEG compression*).
 * `run_experiments.py` — Skrip utama untuk menjalankan perbandingan **LSB Murni** vs **LSB + Hamming (7,4)** pada 9 citra host dari dataset Kaggle.
 * `generate_figures.py` — Skrip untuk membuat grafik perbandingan (PSNR, BER, NC) dan kolase visual hasil ekstraksi beresolusi 300 DPI.
+* `paper_draft.md` — Draf naskah paper lengkap (IMRaD) yang merujuk hasil eksperimen dan ketiga referensi utama.
 * `outputs/` — Hasil eksperimen (`imperceptibility_results.csv`, `robustness_results.csv`, watermark uji, sampel visual di `outputs/samples/`, dan grafik paper di `outputs/figures/`).
 
 ## Cara Menjalankan
