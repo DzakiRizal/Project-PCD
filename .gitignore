@@ -1,6 +1,7 @@
 archive/
 __pycache__/
 *.py[cod]
+outputs/.mplcache/
 .venv/
 venv/
 .DS_Store

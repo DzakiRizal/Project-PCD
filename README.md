@@ -25,7 +25,8 @@ Repositori eksperimen penelitian digital image watermarking yang mengembangkan m
 
 * `watermark_lab.py` — Implementasi Hamming (7,4), LSB embedding/extraction, metrik evaluasi (`MSE`, `PSNR`, `SSIM`, `BER`, `NC`), dan simulasi serangan (*bit-flip*, *salt & pepper*, *Gaussian noise*, *JPEG compression*).
 * `run_experiments.py` — Skrip utama untuk menjalankan perbandingan **LSB Murni** vs **LSB + Hamming (7,4)** pada 9 citra host dari dataset Kaggle.
-* `outputs/` — Hasil eksperimen (`imperceptibility_results.csv`, `robustness_results.csv`, watermark uji, dan sampel visual).
+* `generate_figures.py` — Skrip untuk membuat grafik perbandingan (PSNR, BER, NC) dan kolase visual hasil ekstraksi beresolusi 300 DPI.
+* `outputs/` — Hasil eksperimen (`imperceptibility_results.csv`, `robustness_results.csv`, watermark uji, sampel visual di `outputs/samples/`, dan grafik paper di `outputs/figures/`).
 
 ## Cara Menjalankan
 
@@ -34,7 +35,7 @@ Repositori eksperimen penelitian digital image watermarking yang mengembangkan m
 
 2. **Install dependensi:**
    ```bash
-   pip install numpy pillow
+   pip install numpy pillow matplotlib
    ```
 
 3. **(Opsional) Gunakan watermark sendiri:**
@@ -43,6 +44,11 @@ Repositori eksperimen penelitian digital image watermarking yang mengembangkan m
 4. **Jalankan eksperimen:**
    ```bash
    python run_experiments.py
+   ```
+
+5. **Buat grafik & gambar perbandingan:**
+   ```bash
+   python generate_figures.py
    ```
 
 ## Ringkasan Hasil Eksperimen
