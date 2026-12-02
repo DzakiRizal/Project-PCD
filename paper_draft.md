@@ -9,7 +9,7 @@ Email: [email@institusi.ac.id]
 
 ## Abstrak
 
-Digital image watermarking pada domain spasial menggunakan metode *Least Significant Bit* (LSB) banyak digunakan untuk perlindungan hak cipta karena kesederhanaannya dan kualitas visual (*imperceptibility*) yang tinggi. Namun, metode LSB murni sangat rentan terhadap gangguan bit selama transmisi atau penyimpanan, sehingga bit watermark yang diekstraksi mudah mengalami kerusakan. Penelitian ini mengembangkan metode penyisipan watermark LSB dengan menambahkan pengkodean koreksi kesalahan **Hamming Code (7,4)** sebelum proses penyisipan bit watermark ke dalam citra host. Setiap empat bit data watermark dikodekan menjadi tujuh bit kode sehingga mampu mengoreksi satu kesalahan bit pada setiap blok tujuh bit saat proses ekstraksi. Pengujian dilakukan menggunakan sembilan citra host dari dataset Kaggle (*Watermarked / Not Watermarked Images*) dan watermark biner berukuran $64 \times 64$ piksel, dengan membandingkan metode LSB murni sebagai *baseline* dan kombinasi LSB + Hamming (7,4). Hasil eksperimen menunjukkan bahwa penambahan Hamming (7,4) hanya menurunkan rata-rata PSNR secara tipis dari 72,47 dB menjadi 70,07 dB dengan SSIM rata-rata tetap sebesar 0,999998 dan peningkatan kapasitas terpakai dari 0,74% menjadi 1,30%. Pada pengujian ketahanan (*robustness*), kombinasi LSB + Hamming (7,4) menurunkan *Bit Error Rate* (BER) secara signifikan pada gangguan bit acak, yakni dari 0,0083 menjadi 0,0005 pada serangan *bit-flip* 1% (NC meningkat dari 0,9935 menjadi 0,9996) dan dari 0,0259 menjadi 0,0056 pada *bit-flip* 3% (NC meningkat dari 0,9798 menjadi 0,9956). Sebaliknya, pada *Gaussian noise* ($\sigma = 1,0$) dan kompresi JPEG ($Q = 90$), kedua metode mengalami kerusakan tinggi (BER sekitar 0,48), yang mengonfirmasi batasan domain spasial LSB terhadap gangguan global dan kompresi *lossy*.
+Digital image watermarking pada domain spasial menggunakan metode *Least Significant Bit* (LSB) banyak digunakan untuk perlindungan hak cipta karena kesederhanaannya dan kualitas visual (*imperceptibility*) yang tinggi. Namun, metode LSB murni sangat rentan terhadap gangguan bit selama transmisi atau penyimpanan, sehingga bit watermark yang diekstraksi mudah mengalami kerusakan. Penelitian ini mengembangkan metode penyisipan watermark LSB dengan menambahkan pengkodean koreksi kesalahan **Hamming Code (7,4)** sebelum proses penyisipan bit watermark ke dalam citra host. Setiap empat bit data watermark dikodekan menjadi tujuh bit kode sehingga mampu mengoreksi satu kesalahan bit pada setiap blok tujuh bit saat proses ekstraksi. Pengujian dilakukan menggunakan sembilan citra host dari dataset Kaggle (*Watermarked / Not Watermarked Images*) dan watermark biner berukuran $64 \times 64$ piksel, dengan membandingkan metode LSB murni sebagai *baseline* dan kombinasi LSB + Hamming (7,4). Hasil eksperimen menunjukkan bahwa penambahan Hamming (7,4) hanya menurunkan rata-rata PSNR secara tipis dari 72,48 dB menjadi 70,00 dB dengan SSIM rata-rata tetap sebesar 0,999999 dan peningkatan kapasitas terpakai dari 0,74% menjadi 1,30%. Pada pengujian ketahanan (*robustness*), kombinasi LSB + Hamming (7,4) menurunkan *Bit Error Rate* (BER) secara signifikan pada gangguan bit acak, yakni dari 0,0083 menjadi 0,0005 pada serangan *bit-flip* 1% (NC meningkat dari 0,9946 menjadi 0,9997) dan dari 0,0259 menjadi 0,0056 pada *bit-flip* 3% (NC meningkat dari 0,9832 menjadi 0,9964). Sebaliknya, pada *Gaussian noise* ($\sigma = 1,0$) dan kompresi JPEG ($Q = 90$), kedua metode mengalami kerusakan tinggi (BER sekitar 0,47–0,50), yang mengonfirmasi batasan domain spasial LSB terhadap gangguan global dan kompresi *lossy*.
 
 **Kata kunci:** *Digital Image Watermarking*, *Least Significant Bit* (LSB), *Hamming Code* (7,4), *Peak Signal-to-Noise Ratio* (PSNR), *Bit Error Rate* (BER).
 
@@ -106,18 +106,18 @@ Tabel 1 merangkum perbandingan kualitas *stego-image* antara metode LSB murni da
 
 | Citra Host | Resolusi (px) | LSB Kapasitas (%) | LSB PSNR (dB) | LSB SSIM | Hamming (7,4) Kapasitas (%) | Hamming (7,4) PSNR (dB) | Hamming (7,4) SSIM |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| `animal-cute-fur-white.jpg` | $525 \times 350$ | 0,7430 | 72,66 | 1,000000 | 1,3003 | 70,14 | 0,999999 |
-| `animal-owl-eagle-owl-wisdom-48155.jpeg` | $488 \times 350$ | 0,7994 | 72,08 | 0,999999 | 1,3989 | 69,94 | 0,999999 |
-| `animal-sitting-animals-inside.jpg` | $467 \times 350$ | 0,8353 | 72,03 | 0,999999 | 1,4618 | 69,53 | 0,999999 |
-| `bouquet-young-animal-ostrich-farm-cute-162172.jpeg` | $525 \times 350$ | 0,7430 | 72,36 | 0,999999 | 1,3003 | 70,04 | 0,999998 |
-| `canada-geese-geese-animals-water-53531.jpeg` | $595 \times 350$ | 0,6556 | 73,01 | 0,999998 | 1,1473 | 70,63 | 0,999996 |
-| `grey-crowned-crane-bird-crane-animal-45853.jpeg` | $523 \times 350$ | 0,7459 | 72,45 | 0,999999 | 1,3053 | 70,01 | 0,999998 |
-| `cat-feline-furry-pet-53446.jpeg` | $526 \times 350$ | 0,7416 | 72,51 | 0,999999 | 1,2978 | 69,99 | 0,999998 |
-| `chihuahua-dog-puppy-cute-39388.jpeg` | $525 \times 350$ | 0,7430 | 72,43 | 0,999999 | 1,3003 | 69,93 | 0,999999 |
-| `common-redstart-phoenicurus-phoenicurus-bird-garden.jpg` | $568 \times 350$ | 0,6868 | 72,73 | 1,000000 | 1,2019 | 70,40 | 0,999999 |
-| **Rata-rata** | - | **0,7437** | **72,47** | **0,999999** | **1,3015** | **70,07** | **0,999998** |
+| `animal-cute-fur-white.jpg` | $525 \times 350$ | 0,7430 | 72,62 | 1,000000 | 1,3003 | 70,11 | 0,999999 |
+| `animal-owl-eagle-owl-wisdom-48155.jpeg` | $488 \times 350$ | 0,7994 | 72,08 | 0,999999 | 1,3989 | 69,64 | 0,999999 |
+| `animal-sitting-animals-inside.jpg` | $467 \times 350$ | 0,8353 | 71,91 | 1,000000 | 1,4618 | 69,46 | 0,999999 |
+| `bouquet-young-animal-ostrich-farm-cute-162172.jpeg` | $525 \times 350$ | 0,7430 | 72,47 | 0,999999 | 1,3003 | 69,95 | 0,999998 |
+| `canada-geese-geese-animals-water-53531.jpeg` | $595 \times 350$ | 0,6556 | 73,06 | 0,999998 | 1,1473 | 70,69 | 0,999997 |
+| `grey-crowned-crane-bird-crane-animal-45853.jpeg` | $523 \times 350$ | 0,7459 | 72,52 | 0,999999 | 1,3053 | 70,00 | 0,999999 |
+| `cat-feline-furry-pet-53446.jpeg` | $526 \times 350$ | 0,7416 | 72,40 | 0,999999 | 1,2978 | 69,89 | 0,999998 |
+| `chihuahua-dog-puppy-cute-39388.jpeg` | $525 \times 350$ | 0,7430 | 72,49 | 1,000000 | 1,3003 | 70,04 | 0,999999 |
+| `common-redstart-phoenicurus-phoenicurus-bird-garden.jpg` | $568 \times 350$ | 0,6868 | 72,78 | 1,000000 | 1,2019 | 70,25 | 0,999999 |
+| **Rata-rata** | - | **0,7437** | **72,48** | **0,999999** | **1,3015** | **70,00** | **0,999999** |
 
-Berdasarkan Tabel 1 dan Gambar 1, penambahan bit paritas Hamming (7,4) meningkatkan rata-rata pemakaian kapasitas sebesar 75% (dari 0,74% menjadi 1,30%). Konsekuensinya, rata-rata PSNR menurun sebesar 2,40 dB dari 72,47 dB menjadi 70,07 dB. Penurunan ini tergolong sangat kecil dan seluruh *stego-image* tetap berada jauh di atas ambang batas kualitas visual yang baik ($\ge 40$ dB) dengan nilai SSIM rata-rata 0,999998. Konsisten dengan temuan Setiawati dkk. (2023) [1], citra host beresolusi lebih besar (`canada-geese`, $595 \times 350$) menghasilkan PSNR tertinggi (70,63 dB), sedangkan citra beresolusi paling kecil (`animal-sitting-animals-inside`, $467 \times 350$) menghasilkan PSNR terendah (69,53 dB).
+Berdasarkan Tabel 1 dan Gambar 1, penambahan bit paritas Hamming (7,4) meningkatkan rata-rata pemakaian kapasitas sebesar 75% (dari 0,74% menjadi 1,30%). Konsekuensinya, rata-rata PSNR menurun sebesar 2,48 dB dari 72,48 dB menjadi 70,00 dB. Penurunan ini tergolong sangat kecil dan seluruh *stego-image* tetap berada jauh di atas ambang batas kualitas visual yang baik ($\ge 40$ dB) dengan nilai SSIM rata-rata 0,999999. Konsisten dengan temuan Setiawati dkk. (2023) [1], citra host beresolusi lebih besar (`canada-geese`, $595 \times 350$) menghasilkan PSNR tertinggi (70,69 dB), sedangkan citra beresolusi paling kecil (`animal-sitting-animals-inside`, $467 \times 350$) menghasilkan PSNR terendah (69,46 dB).
 
 ![Perbandingan PSNR](outputs/figures/fig1_psnr_comparison.png)  
 **Gambar 1.** Perbandingan nilai PSNR (dB) pada sembilan citra host antara LSB murni dan LSB + Hamming (7,4).
@@ -131,13 +131,13 @@ Tabel 2 menyajikan rata-rata nilai BER dan NC dari sembilan citra uji pada delap
 | Skenario Serangan | LSB BER | LSB NC | LSB + Hamming (7,4) BER | LSB + Hamming (7,4) NC |
 | :--- | :---: | :---: | :---: | :---: |
 | *No Attack* | 0,0000 | 1,0000 | 0,0000 | 1,0000 |
-| *Bit-Flip* 1% | 0,0083 | 0,9935 | **0,0005** | **0,9996** |
-| *Bit-Flip* 3% | 0,0259 | 0,9798 | **0,0056** | **0,9956** |
-| *Bit-Flip* 5% | 0,0481 | 0,9622 | **0,0210** | **0,9836** |
-| *Salt & Pepper* 0,5% | 0,0044 | 0,9966 | **0,0042** | **0,9968** |
-| *Salt & Pepper* 1,0% | 0,0076 | 0,9941 | **0,0066** | **0,9949** |
-| *Gaussian noise* ($\sigma = 1,0$) | 0,4812 | 0,5822 | 0,4988 | 0,5676 |
-| JPEG ($Q = 90$) | 0,4816 | 0,5922 | 0,4766 | 0,5934 |
+| *Bit-Flip* 1% | 0,0083 | 0,9946 | **0,0005** | **0,9997** |
+| *Bit-Flip* 3% | 0,0259 | 0,9832 | **0,0056** | **0,9964** |
+| *Bit-Flip* 5% | 0,0481 | 0,9687 | **0,0210** | **0,9864** |
+| *Salt & Pepper* 0,5% | 0,0039 | 0,9975 | **0,0027** | **0,9983** |
+| *Salt & Pepper* 1,0% | 0,0063 | 0,9959 | **0,0056** | **0,9964** |
+| *Gaussian noise* ($\sigma = 1,0$) | 0,4815 | 0,6384 | 0,4990 | 0,6246 |
+| JPEG ($Q = 90$) | 0,4712 | 0,6521 | 0,4750 | 0,6489 |
 
 ![Perbandingan BER](outputs/figures/fig2_robustness_ber.png)  
 **Gambar 2.** Perbandingan rata-rata *Bit Error Rate* (BER) pada delapan skenario serangan.
@@ -146,8 +146,8 @@ Tabel 2 menyajikan rata-rata nilai BER dan NC dari sembilan citra uji pada delap
 **Gambar 3.** Perbandingan rata-rata *Normalized Correlation* (NC) pada delapan skenario serangan.
 
 Dari Tabel 2, Gambar 2, dan Gambar 3 terlihat tiga temuan penting:
-1. **Peningkatan ketahanan signifikan pada gangguan bit acak (*Bit-Flip*):** Pada gangguan *bit-flip* 1%, Hamming (7,4) menurunkan BER dari 0,0083 menjadi 0,0005 (perbaikan sekitar 16 kali lipat) dengan NC mendekati sempurna (0,9996). Pada *bit-flip* 3% dan 5%, BER juga turun drastis masing-masing dari 0,0259 menjadi 0,0056 dan dari 0,0481 menjadi 0,0210. Secara visual pada Gambar 4, bintik kesalahan pada watermark hasil ekstraksi *bit-flip* 3% berkurang nyata dibandingkan LSB murni.
-2. **Perbaikan terbatas pada *Salt & Pepper noise*:** Pada *Salt & Pepper* 1,0%, BER turun tipis dari 0,0076 menjadi 0,0066. Hal ini terjadi karena satu piksel yang terkena *Salt & Pepper* mengubah ketiga kanal warna (R, G, B) secara bersamaan menjadi 0 atau 255, sehingga menimbulkan *burst error* sebanyak 3 bit berurutan. Ketika 2 atau 3 bit dalam satu blok 7 bit rusak sekaligus, Hamming (7,4) melampaui kapasitas koreksi 1 bit per blok.
+1. **Peningkatan ketahanan signifikan pada gangguan bit acak (*Bit-Flip*):** Pada gangguan *bit-flip* 1%, Hamming (7,4) menurunkan BER dari 0,0083 menjadi 0,0005 (perbaikan sekitar 16 kali lipat) dengan NC mendekati sempurna (0,9997). Pada *bit-flip* 3% dan 5%, BER juga turun drastis masing-masing dari 0,0259 menjadi 0,0056 dan dari 0,0481 menjadi 0,0210. Secara visual pada Gambar 4, bintik kesalahan pada watermark hasil ekstraksi *bit-flip* 3% berkurang nyata dibandingkan LSB murni.
+2. **Perbaikan terbatas pada *Salt & Pepper noise*:** Pada *Salt & Pepper* 1,0%, BER turun tipis dari 0,0063 menjadi 0,0056. Hal ini terjadi karena satu piksel yang terkena *Salt & Pepper* mengubah ketiga kanal warna (R, G, B) secara bersamaan menjadi 0 atau 255, sehingga menimbulkan *burst error* sebanyak 3 bit berurutan. Ketika 2 atau 3 bit dalam satu blok 7 bit rusak sekaligus, Hamming (7,4) melampaui kapasitas koreksi 1 bit per blok.
 3. **Keterbatasan terhadap *Gaussian noise* dan kompresi JPEG:** Pada *Gaussian noise* ($\sigma = 1,0$) dan kompresi JPEG ($Q = 90$), kedua metode mencatat BER sekitar 0,48 dan watermark tidak lagi terbaca (Gambar 4). Pembulatan intensitas piksel pada *Gaussian noise* dan kuantisasi frekuensi pada kompresi JPEG memodifikasi hampir seluruh bit LSB secara masif, sehingga membuktikan secara empiris bahwa Hamming (7,4) pada domain spasial LSB tidak tahan terhadap kompresi *lossy* dan derau aditif global.
 
 ![Perbandingan Visual](outputs/figures/fig4_visual_comparison.png)  
@@ -157,7 +157,7 @@ Dari Tabel 2, Gambar 2, dan Gambar 3 terlihat tiga temuan penting:
 
 ## 4. Kesimpulan
 
-Pengembangan metode *digital image watermarking* dengan mengombinasikan **Least Significant Bit (LSB)** dan **Hamming Code (7,4)** berhasil meningkatkan ketahanan pemulihan watermark dibandingkan metode LSB murni pada penelitian acuan Setiawati dkk. (2023). Penambahan bit paritas sebesar 75% hanya menurunkan rata-rata PSNR dari 72,47 dB menjadi 70,07 dB (SSIM 0,999998), sehingga kualitas visual *stego-image* tetap terjaga sangat baik. Pada pengujian ketahanan, Hamming (7,4) mampu menurunkan BER secara drastis pada gangguan bit acak, yakni dari 0,0083 menjadi 0,0005 (*bit-flip* 1%) dan dari 0,0259 menjadi 0,0056 (*bit-flip* 3%).
+Pengembangan metode *digital image watermarking* dengan mengombinasikan **Least Significant Bit (LSB)** dan **Hamming Code (7,4)** berhasil meningkatkan ketahanan pemulihan watermark dibandingkan metode LSB murni pada penelitian acuan Setiawati dkk. (2023). Penambahan bit paritas sebesar 75% hanya menurunkan rata-rata PSNR dari 72,48 dB menjadi 70,00 dB (SSIM 0,999999), sehingga kualitas visual *stego-image* tetap terjaga sangat baik. Pada pengujian ketahanan, Hamming (7,4) mampu menurunkan BER secara drastis pada gangguan bit acak, yakni dari 0,0083 menjadi 0,0005 (*bit-flip* 1%) dan dari 0,0259 menjadi 0,0056 (*bit-flip* 3%).
 
 Penelitian ini juga memvalidasi keterbatasan metode secara objektif, yakni kebutuhan kapasitas penyisipan 75% lebih besar serta kerentanan terhadap *burst error*, *Gaussian noise*, dan kompresi *lossy* JPEG (BER ~0,48). Untuk penelitian selanjutnya, metode ini dapat dikembangkan dengan menambahkan teknik *bit interleaving* sebelum penyisipan untuk memecah *burst error*, atau memindahkan domain penyisipan ke domain transformasi (DWT/DCT) agar tahan terhadap kompresi JPEG serta manipulasi geometris seperti *cropping* dan *resizing*.
 

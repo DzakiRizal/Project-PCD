@@ -25,11 +25,11 @@ Repositori eksperimen penelitian digital image watermarking yang mengembangkan m
 
 ## Struktur Proyek
 
-* `watermark_lab.py` — Implementasi Hamming (7,4), LSB embedding/extraction, metrik evaluasi (`MSE`, `PSNR`, `SSIM`, `BER`, `NC`), dan simulasi serangan (*bit-flip*, *salt & pepper*, *Gaussian noise*, *JPEG compression*).
-* `run_experiments.py` — Skrip utama untuk menjalankan perbandingan **LSB Murni** vs **LSB + Hamming (7,4)** pada 9 citra host dari dataset Kaggle.
-* `generate_figures.py` — Skrip untuk membuat grafik perbandingan (PSNR, BER, NC) dan kolase visual hasil ekstraksi beresolusi 300 DPI.
-* `paper_draft.md` — Draf naskah paper lengkap (IMRaD) yang merujuk hasil eksperimen dan ketiga referensi utama.
-* `outputs/` — Hasil eksperimen (`imperceptibility_results.csv`, `robustness_results.csv`, watermark uji, sampel visual di `outputs/samples/`, dan grafik paper di `outputs/figures/`).
+* `watermark_lab.py`: Implementasi Hamming (7,4), LSB embedding/extraction, metrik evaluasi (`MSE`, `PSNR`, `SSIM`, `BER`, `NC`), dan simulasi serangan (*bit-flip*, *salt & pepper*, *Gaussian noise*, *JPEG compression*).
+* `run_experiments.py`: Skrip utama untuk menjalankan perbandingan **LSB Murni** vs **LSB + Hamming (7,4)** pada 9 citra host dari dataset Kaggle.
+* `generate_figures.py`: Skrip untuk membuat grafik perbandingan (PSNR, BER, NC) dan kolase visual hasil ekstraksi beresolusi 300 DPI.
+* `paper_draft.md`: Draf naskah paper lengkap (IMRaD) yang merujuk hasil eksperimen dan ketiga referensi utama.
+* `outputs/`: Hasil eksperimen (`imperceptibility_results.csv`, `robustness_results.csv`, watermark uji, sampel visual di `outputs/samples/`, dan grafik paper di `outputs/figures/`).
 
 ## Cara Menjalankan
 
@@ -59,11 +59,11 @@ Repositori eksperimen penelitian digital image watermarking yang mengembangkan m
 Rata-rata hasil pengujian pada 9 citra host dengan watermark biner `64×64`:
 
 * **Imperceptibility:**
-  * LSB Murni: PSNR **72,47 dB**, SSIM **0,999999**, kapasitas terpakai **0,74%**
-  * LSB + Hamming (7,4): PSNR **70,07 dB**, SSIM **0,999998**, kapasitas terpakai **1,30%**
+  * LSB Murni: PSNR **72,48 dB**, SSIM **0,999999**, kapasitas terpakai **0,74%**
+  * LSB + Hamming (7,4): PSNR **70,00 dB**, SSIM **0,999999**, kapasitas terpakai **1,30%**
 * **Robustness:**
   * *Bit-Flip* 1%: BER turun dari `0,0083` (LSB) menjadi `0,0005` (Hamming 7,4)
   * *Bit-Flip* 3%: BER turun dari `0,0259` (LSB) menjadi `0,0056` (Hamming 7,4)
   * *Bit-Flip* 5%: BER turun dari `0,0481` (LSB) menjadi `0,0210` (Hamming 7,4)
-  * *Salt & Pepper* 1%: BER `0,0076` (LSB) vs `0,0066` (Hamming 7,4)
-  * *Gaussian* ($\sigma=1.0$) & *JPEG* ($Q=90$): keduanya mengalami kerusakan tinggi (BER ~`0,48`), memvalidasi batasan metode LSB spasial terhadap gangguan global dan kompresi lossy.
+  * *Salt & Pepper* 1%: BER `0,0063` (LSB) vs `0,0056` (Hamming 7,4)
+  * *Gaussian* ($\sigma=1.0$) & *JPEG* ($Q=90$): keduanya mengalami kerusakan tinggi (BER ~`0,47–0,50`), memvalidasi batasan metode LSB spasial terhadap gangguan global dan kompresi lossy.

@@ -25,7 +25,14 @@ def load_or_create_watermark(path: Path, size: tuple[int, int] = (64, 64)) -> Im
     """Load custom watermark.png if present; otherwise generate a crisp binary test logo."""
     custom_path = Path("watermark.png")
     if custom_path.exists():
-        return Image.open(custom_path).convert("L").resize(size, Image.Resampling.NEAREST)
+        import numpy as np
+
+        gray = Image.open(custom_path).convert("L").resize(size, Image.Resampling.LANCZOS)
+        # Threshold at 200 preserves light-colored logos (such as cyan/blue) on white backgrounds.
+        binary = ((np.asarray(gray) >= 200).astype(np.uint8)) * 255
+        img = Image.fromarray(binary, mode="L")
+        img.save(path)
+        return img
 
     w, h = size
     img = Image.new("L", (w, h), 255)
