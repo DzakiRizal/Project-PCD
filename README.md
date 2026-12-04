@@ -88,5 +88,5 @@ Seluruh serangan acak memakai seed tetap, sehingga hasil di `results/` dapat dir
 
 1. I. Setiawati, M. T. Hermanto, dan E. I. H. Ujianto, "Implementation of digital watermarking on images using the least significant bit method," *Int. J. Eng., Technol. Natural Sci.*, vol. 5, no. 1, hlm. 10–18, 2023.
 2. R. J. Mstafa dan K. M. Elleithy, "A highly secure video steganography using Hamming code (7, 4)," *Proc. IEEE LISAT*, 2014, doi: [10.1109/LISAT.2014.6845191](https://doi.org/10.1109/LISAT.2014.6845191).
-3. S. N. V. J. D. Kosuru dkk., "Digital image steganography with error correction on extracted data," *IEEE Access*, vol. 11, hlm. 80945–80957, 2023, doi: [10.1109/ACCESS.2023.3300918](https://doi.org/10.1109/ACCESS.2023.3300918).
+3. S. N. V. J. Devi Kosuru dkk., "Digital image steganography with error correction on extracted data," *IEEE Access*, vol. 11, hlm. 80945–80957, 2023, doi: [10.1109/ACCESS.2023.3300918](https://doi.org/10.1109/ACCESS.2023.3300918).
 4. R. W. Hamming, "Error detecting and error correcting codes," *Bell Syst. Tech. J.*, vol. 29, no. 2, hlm. 147–160, 1950.
