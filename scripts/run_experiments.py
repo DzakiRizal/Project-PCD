@@ -235,15 +235,25 @@ def gaussian(hosts: list[dict], stegos: dict) -> list[dict]:
 
 
 def save_samples(hosts: list[dict], stegos: dict) -> None:
-    """Images for the visual comparison figure (one host, first seed)."""
+    """Images for the visual figures (one host, first seed).
+
+    host.png / stego_{method}.png        : host image before and after embedding
+    attacked_{method}_{slug}.png         : stego image after an attack
+    {method}_{slug}.png, label.png       : extracted and original watermark
+    """
     folder = RESULTS / "samples"
     folder.mkdir(exist_ok=True)
     h = next(h for h in hosts if h["file"] == SAMPLE_HOST)
+    h["image"].save(folder / "host.png")
     h["label"].save(folder / "label.png")
     for method in METHODS:
         stego, info = stegos[(h["file"], method)]
+        stego.save(folder / f"stego_{method}.png")
         for attack, slug in SAMPLE_ATTACKS.items():
-            image, _ = lsb.extract(ATTACKS[attack](stego, SEEDS[0] + h["seed_offset"]), info)
+            attacked = ATTACKS[attack](stego, SEEDS[0] + h["seed_offset"])
+            if attack != "No Attack":
+                attacked.save(folder / f"attacked_{method}_{slug}.png")
+            image, _ = lsb.extract(attacked, info)
             image.save(folder / f"{method}_{slug}.png")
 
 
