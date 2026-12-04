@@ -63,6 +63,10 @@ Seluruh serangan acak memakai seed tetap, sehingga hasil di `results/` dapat dir
 
 **Kualitas citra.** PSNR rata-rata turun dari 69,96 dB (LSB) menjadi 67,49 dB (LSB + Hamming), sesuai prediksi teoretis 10·log₁₀(7/4) = 2,43 dB; SSIM tetap ≥ 0,9998. Tren PSNR per citra sejalan dengan penelitian acuan (korelasi peringkat ρ = 0,98).
 
+![Citra sebelum dan sesudah penyisipan](results/figures/fig3_citra_sebelum_sesudah.png)
+
+Stego-image (b, c) tidak dapat dibedakan dari citra asli (a). Piksel yang berubah (d) terkumpul di baris teratas karena penyisipan dilakukan berurutan. Panel (e) dan (f) memperlihatkan stego-image setelah serangan. Citra asli, stego-image, dan citra hasil serangan tersimpan di `results/samples/`.
+
 **Ketahanan** (BER watermark, rata-rata 9 citra × 5 seed):
 
 | Serangan | LSB | LSB + Hamming | Hamming lebih baik |
@@ -82,7 +86,7 @@ Seluruh serangan acak memakai seed tetap, sehingga hasil di `results/` dapat dir
 - Salt & pepper merusak ketiga kanal satu piksel sekaligus, sehingga error menumpuk dalam satu blok (21× lebih sering daripada error acak). Blok dengan dua error selalu salah dikoreksi menjadi tiga error, sehingga Hamming tidak membantu.
 - Derau Gaussian (σ = 1) dan JPEG membalik bit LSB dengan peluang ≈ 0,5, jauh di atas p\*; kedua metode gagal. Ini adalah batasan penyisipan pada domain spasial LSB.
 
-![BER teori vs empiris](results/figures/fig4_ber_teori_empiris.png)
+![BER teori vs empiris](results/figures/fig5_ber_teori_empiris.png)
 
 ## Referensi
 

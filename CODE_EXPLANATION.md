@@ -13,7 +13,7 @@ Dokumen ini menjelaskan struktur, alasan pemilihan sintaks, serta fungsi-fungsi 
    * [attacks.py](watermarking/attacks.py): simulasi serangan.
    * [theory.py](watermarking/theory.py): model analitis untuk menjelaskan hasil eksperimen.
 2. [scripts/run_experiments.py](scripts/run_experiments.py): memuat 9 citra host dari dataset Kaggle dan [assets/watermark.png](assets/watermark.png), menjalankan perbandingan **LSB Murni** vs **LSB + Hamming (7,4)**, lalu menyimpan hasil ke `results/*.csv`, `results/summary.json`, dan `results/samples/`.
-3. [scripts/make_figures.py](scripts/make_figures.py): membaca CSV dari `results/` dan menghasilkan 5 grafik di `results/figures/`.
+3. [scripts/make_figures.py](scripts/make_figures.py): membaca CSV dari `results/` dan menghasilkan 6 grafik di `results/figures/`.
 
 Kedua skrip dijalankan sebagai modul dari folder utama (`python -m scripts.run_experiments`) agar paket `watermarking` dapat diimpor tanpa mengubah `sys.path`.
 
@@ -110,6 +110,7 @@ Modul ini berisi model matematis yang dipakai untuk menjelaskan hasil eksperimen
 * **`load_hosts()`:** Memuat dan me-resize host. Setiap host diberi `seed_offset` berbeda: karena penyisipan berurutan dari piksel pertama, memakai seed yang sama untuk semua host akan menghasilkan pola error yang identik pada bit-bit watermark di semua citra.
 * **`ATTACKS`:** `dict` berisi nama serangan → fungsi `lambda`, sehingga semua skenario dijalankan dalam satu loop yang seragam. Serangan acak diulang dengan 5 seed; LSB dan LSB + Hamming menerima pola serangan yang sama sehingga dapat dibandingkan berpasangan.
 * **Fungsi eksperimen:** `imperceptibility`, `robustness`, `robustness_summary`, `bitflip_sweep` (13 nilai `p` × 30 seed untuk membandingkan teori dan empiris), `block_errors` (distribusi error per blok salt & pepper vs error acak), dan `gaussian`. Setiap fungsi mengembalikan list `dict` yang ditulis ke CSV dengan `csv.DictWriter`.
+* **`save_samples()`:** Menyimpan contoh visual untuk satu citra host (seed pertama) ke `results/samples/`: citra host asli (`host.png`), stego-image tiap metode (`stego_*.png`), stego-image setelah serangan (`attacked_*.png`), serta label asli dan label hasil ekstraksi. Semua disimpan dalam format PNG (lossless) agar bit LSB tidak berubah saat disimpan.
 * **`summarize()`:** Merangkum rata-rata ± simpangan baku dan besaran teoretis (titik potong, toleransi derau) ke `summary.json`.
 
 ---
@@ -120,6 +121,7 @@ Modul ini berisi model matematis yang dipakai untuk menjelaskan hasil eksperimen
 * **`style()`:** Gaya grafik untuk naskah format IEEE: font Times New Roman 8 pt, lebar satu kolom 3,5 inci, resolusi 600 DPI, dengan palet `#475569` (LSB Murni) dan `#0F766E` (LSB + Hamming 7,4).
 * **`fig_block_diagram()`:** Diagram alur penyisipan dan ekstraksi, digambar dengan `FancyBboxPatch` dan `FancyArrowPatch`.
 * **`fig_psnr()`:** Grafik batang horizontal PSNR per citra: nilai penelitian acuan, replikasi LSB, dan LSB + Hamming.
+* **`fig_host_images()`:** Grid 2 × 3 citra host sebelum dan sesudah penyisipan: host asli, stego-image LSB dan LSB + Hamming beserta PSNR-nya, peta piksel yang berubah (dihitung dengan `np.any(host != stego, axis=2)`), serta stego-image setelah salt & pepper dan JPEG beserta BER watermark hasil ekstraksinya.
 * **`fig_visual()`:** Grid 2 × 5 watermark asli dan hasil ekstraksi pada beberapa serangan. Parameter `interpolation="nearest"` wajib pada `imshow()` agar piksel biner tampil tajam.
 * **`fig_ber_curve()`:** Kurva BER terhadap probabilitas bit-flip pada skala log, membandingkan teori (garis) dan empiris (penanda), beserta titik potong $p^*$.
 * **`fig_block_errors()`:** Proporsi blok dengan ≥ 2 error untuk salt & pepper dibanding error acak dan model teoretis.

@@ -14,7 +14,7 @@ import numpy as np
 from matplotlib.patches import FancyArrowPatch, FancyBboxPatch
 from PIL import Image
 
-from watermarking import theory
+from watermarking import metrics, theory
 
 RESULTS = Path(__file__).resolve().parents[1] / "results"
 FIG_DIR = RESULTS / "figures"
@@ -119,6 +119,48 @@ def fig_psnr(out: Path) -> None:
     plt.close(fig)
 
 
+def fig_host_images(out: Path) -> None:
+    """Host before/after embedding, amplified difference, and the stego image after attacks."""
+    host = Image.open(SAMPLES / "host.png").convert("RGB")
+    label = np.asarray(Image.open(SAMPLES / "label.png").convert("L")) >= 128
+    stego = {m: Image.open(SAMPLES / f"stego_{m}.png").convert("RGB") for m in ("LSB", "LSB+Hamming74")}
+    diff = np.any(np.asarray(host, dtype=int) != np.asarray(stego["LSB+Hamming74"], dtype=int), axis=2)
+
+    def ber_of(slug: str) -> str:
+        bits = np.asarray(Image.open(SAMPLES / f"LSB+Hamming74_{slug}.png").convert("L")) >= 128
+        return f"BER watermark {np.mean(bits != label):.4f}".replace(".", ",")
+
+    def psnr_of(image: Image.Image) -> str:
+        return f"PSNR {metrics.psnr(host, image):.2f} dB".replace(".", ",")
+
+    panels = [
+        ("(a) Host asli", host, ""),
+        ("(b) Stego LSB", stego["LSB"], psnr_of(stego["LSB"])),
+        ("(c) Stego LSB+Hamming", stego["LSB+Hamming74"], psnr_of(stego["LSB+Hamming74"])),
+        ("(d) Piksel berubah", ~diff, f"{diff.mean() * 100:.1f}% piksel".replace(".", ",")),
+        ("(e) S&P 1%", Image.open(SAMPLES / "attacked_LSB+Hamming74_salt_and_pepper_1pct.png"),
+         ber_of("salt_and_pepper_1pct")),
+        ("(f) JPEG Q=90", Image.open(SAMPLES / "attacked_LSB+Hamming74_jpeg_q90.png"), ber_of("jpeg_q90")),
+    ]
+    fig, axes = plt.subplots(2, 3, figsize=(COL_W, 2.05))
+    for ax, (title, image, note) in zip(axes.ravel(), panels):
+        if isinstance(image, np.ndarray):
+            ax.imshow(image, cmap="gray", vmin=0, vmax=1, interpolation="nearest")
+        else:
+            ax.imshow(np.asarray(image))
+        ax.set_xticks([])
+        ax.set_yticks([])
+        for s in ax.spines.values():
+            s.set_linewidth(0.4)
+            s.set_color("#94A3B8")
+        ax.set_title(title, fontsize=6.3, pad=2)
+        if note:
+            ax.set_xlabel(note, fontsize=5.8, labelpad=1.5)
+    fig.subplots_adjust(wspace=0.06, hspace=0.32)
+    fig.savefig(out)
+    plt.close(fig)
+
+
 def fig_visual(out: Path) -> None:
     label = np.asarray(Image.open(SAMPLES / "label.png").convert("L")) >= 128
     cols = [("Asli", None), ("Tanpa\nserangan", "no_attack"), ("Bit-flip\n3%", "bit-flip_3pct"),
@@ -219,10 +261,11 @@ def main() -> None:
     summary = json.loads((RESULTS / "summary.json").read_text(encoding="utf-8"))
     fig_block_diagram(FIG_DIR / "fig1_diagram_metode.png")
     fig_psnr(FIG_DIR / "fig2_psnr_replikasi.png")
-    fig_visual(FIG_DIR / "fig3_visual_ekstraksi.png")
-    fig_ber_curve(FIG_DIR / "fig4_ber_teori_empiris.png", summary)
-    fig_block_errors(FIG_DIR / "fig5_error_per_blok.png")
-    print("Generated 5 IEEE figures in", FIG_DIR)
+    fig_host_images(FIG_DIR / "fig3_citra_sebelum_sesudah.png")
+    fig_visual(FIG_DIR / "fig4_visual_ekstraksi.png")
+    fig_ber_curve(FIG_DIR / "fig5_ber_teori_empiris.png", summary)
+    fig_block_errors(FIG_DIR / "fig6_error_per_blok.png")
+    print("Generated 6 IEEE figures in", FIG_DIR)
 
 
 if __name__ == "__main__":
