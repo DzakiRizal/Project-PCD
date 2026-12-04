@@ -1,0 +1,577 @@
+image,method,attack,seed,ber,nc
+Cut fur white,LSB,No Attack,42,0.0,1.0
+Cut fur white,LSB,Bit-Flip 1%,42,0.0076,0.995249
+Cut fur white,LSB,Bit-Flip 1%,43,0.0096,0.993993
+Cut fur white,LSB,Bit-Flip 1%,44,0.008,0.994995
+Cut fur white,LSB,Bit-Flip 1%,45,0.0128,0.991986
+Cut fur white,LSB,Bit-Flip 1%,46,0.0092,0.994247
+Cut fur white,LSB,Bit-Flip 3%,42,0.0244,0.984674
+Cut fur white,LSB,Bit-Flip 3%,43,0.0328,0.979354
+Cut fur white,LSB,Bit-Flip 3%,44,0.0264,0.983402
+Cut fur white,LSB,Bit-Flip 3%,45,0.0344,0.97833
+Cut fur white,LSB,Bit-Flip 3%,46,0.0296,0.981383
+Cut fur white,LSB,Bit-Flip 5%,42,0.0472,0.970187
+Cut fur white,LSB,Bit-Flip 5%,43,0.0548,0.96528
+Cut fur white,LSB,Bit-Flip 5%,44,0.0508,0.967849
+Cut fur white,LSB,Bit-Flip 5%,45,0.0588,0.962712
+Cut fur white,LSB,Bit-Flip 5%,46,0.0548,0.965287
+Cut fur white,LSB,Salt & Pepper 0.5%,42,0.002,0.998751
+Cut fur white,LSB,Salt & Pepper 0.5%,43,0.0012,0.999251
+Cut fur white,LSB,Salt & Pepper 0.5%,44,0.0012,0.999251
+Cut fur white,LSB,Salt & Pepper 0.5%,45,0.004,0.997504
+Cut fur white,LSB,Salt & Pepper 0.5%,46,0.0,1.0
+Cut fur white,LSB,Salt & Pepper 1.0%,42,0.0048,0.997
+Cut fur white,LSB,Salt & Pepper 1.0%,43,0.0032,0.998001
+Cut fur white,LSB,Salt & Pepper 1.0%,44,0.004,0.997501
+Cut fur white,LSB,Salt & Pepper 1.0%,45,0.006,0.996252
+Cut fur white,LSB,Salt & Pepper 1.0%,46,0.0032,0.998001
+Cut fur white,LSB,Gaussian sigma=1.0,42,0.4736,0.65768
+Cut fur white,LSB,Gaussian sigma=1.0,43,0.492,0.64102
+Cut fur white,LSB,Gaussian sigma=1.0,44,0.4912,0.639942
+Cut fur white,LSB,Gaussian sigma=1.0,45,0.4924,0.638813
+Cut fur white,LSB,Gaussian sigma=1.0,46,0.5048,0.628561
+Cut fur white,LSB,JPEG Q=90,42,0.4712,0.659757
+Cut fur white,LSB+Hamming74,No Attack,42,0.0,1.0
+Cut fur white,LSB+Hamming74,Bit-Flip 1%,42,0.0,1.0
+Cut fur white,LSB+Hamming74,Bit-Flip 1%,43,0.0,1.0
+Cut fur white,LSB+Hamming74,Bit-Flip 1%,44,0.0012,0.999251
+Cut fur white,LSB+Hamming74,Bit-Flip 1%,45,0.0024,0.998502
+Cut fur white,LSB+Hamming74,Bit-Flip 1%,46,0.0032,0.998003
+Cut fur white,LSB+Hamming74,Bit-Flip 3%,42,0.004,0.997503
+Cut fur white,LSB+Hamming74,Bit-Flip 3%,43,0.0104,0.993492
+Cut fur white,LSB+Hamming74,Bit-Flip 3%,44,0.0076,0.995248
+Cut fur white,LSB+Hamming74,Bit-Flip 3%,45,0.0064,0.996
+Cut fur white,LSB+Hamming74,Bit-Flip 3%,46,0.0104,0.993497
+Cut fur white,LSB+Hamming74,Bit-Flip 5%,42,0.0224,0.985944
+Cut fur white,LSB+Hamming74,Bit-Flip 5%,43,0.0272,0.982912
+Cut fur white,LSB+Hamming74,Bit-Flip 5%,44,0.0192,0.987958
+Cut fur white,LSB+Hamming74,Bit-Flip 5%,45,0.02,0.987446
+Cut fur white,LSB+Hamming74,Bit-Flip 5%,46,0.0204,0.98722
+Cut fur white,LSB+Hamming74,Salt & Pepper 0.5%,42,0.0048,0.997001
+Cut fur white,LSB+Hamming74,Salt & Pepper 0.5%,43,0.0012,0.999251
+Cut fur white,LSB+Hamming74,Salt & Pepper 0.5%,44,0.0016,0.999001
+Cut fur white,LSB+Hamming74,Salt & Pepper 0.5%,45,0.0036,0.997753
+Cut fur white,LSB+Hamming74,Salt & Pepper 0.5%,46,0.0016,0.999001
+Cut fur white,LSB+Hamming74,Salt & Pepper 1.0%,42,0.0088,0.994498
+Cut fur white,LSB+Hamming74,Salt & Pepper 1.0%,43,0.0048,0.997001
+Cut fur white,LSB+Hamming74,Salt & Pepper 1.0%,44,0.0024,0.998501
+Cut fur white,LSB+Hamming74,Salt & Pepper 1.0%,45,0.0048,0.997002
+Cut fur white,LSB+Hamming74,Salt & Pepper 1.0%,46,0.0052,0.996751
+Cut fur white,LSB+Hamming74,Gaussian sigma=1.0,42,0.492,0.640527
+Cut fur white,LSB+Hamming74,Gaussian sigma=1.0,43,0.5008,0.632614
+Cut fur white,LSB+Hamming74,Gaussian sigma=1.0,44,0.514,0.618698
+Cut fur white,LSB+Hamming74,Gaussian sigma=1.0,45,0.4948,0.638521
+Cut fur white,LSB+Hamming74,Gaussian sigma=1.0,46,0.4964,0.636269
+Cut fur white,LSB+Hamming74,JPEG Q=90,42,0.4656,0.663609
+Owl eagle owl wisdom,LSB,No Attack,42,0.0,1.0
+Owl eagle owl wisdom,LSB,Bit-Flip 1%,42,0.0116,0.992738
+Owl eagle owl wisdom,LSB,Bit-Flip 1%,43,0.0088,0.994494
+Owl eagle owl wisdom,LSB,Bit-Flip 1%,44,0.0104,0.993497
+Owl eagle owl wisdom,LSB,Bit-Flip 1%,45,0.0092,0.99425
+Owl eagle owl wisdom,LSB,Bit-Flip 1%,46,0.0136,0.991483
+Owl eagle owl wisdom,LSB,Bit-Flip 3%,42,0.0316,0.980097
+Owl eagle owl wisdom,LSB,Bit-Flip 3%,43,0.0276,0.982638
+Owl eagle owl wisdom,LSB,Bit-Flip 3%,44,0.0328,0.979359
+Owl eagle owl wisdom,LSB,Bit-Flip 3%,45,0.0296,0.981383
+Owl eagle owl wisdom,LSB,Bit-Flip 3%,46,0.0328,0.97935
+Owl eagle owl wisdom,LSB,Bit-Flip 5%,42,0.0496,0.968611
+Owl eagle owl wisdom,LSB,Bit-Flip 5%,43,0.0508,0.967838
+Owl eagle owl wisdom,LSB,Bit-Flip 5%,44,0.0472,0.970208
+Owl eagle owl wisdom,LSB,Bit-Flip 5%,45,0.046,0.97098
+Owl eagle owl wisdom,LSB,Bit-Flip 5%,46,0.0532,0.96632
+Owl eagle owl wisdom,LSB,Salt & Pepper 0.5%,42,0.0,1.0
+Owl eagle owl wisdom,LSB,Salt & Pepper 0.5%,43,0.0024,0.998502
+Owl eagle owl wisdom,LSB,Salt & Pepper 0.5%,44,0.0008,0.999501
+Owl eagle owl wisdom,LSB,Salt & Pepper 0.5%,45,0.0008,0.999501
+Owl eagle owl wisdom,LSB,Salt & Pepper 0.5%,46,0.0016,0.999001
+Owl eagle owl wisdom,LSB,Salt & Pepper 1.0%,42,0.0032,0.998001
+Owl eagle owl wisdom,LSB,Salt & Pepper 1.0%,43,0.0036,0.997752
+Owl eagle owl wisdom,LSB,Salt & Pepper 1.0%,44,0.006,0.996249
+Owl eagle owl wisdom,LSB,Salt & Pepper 1.0%,45,0.0008,0.999501
+Owl eagle owl wisdom,LSB,Salt & Pepper 1.0%,46,0.0048,0.997
+Owl eagle owl wisdom,LSB,Gaussian sigma=1.0,42,0.4892,0.64388
+Owl eagle owl wisdom,LSB,Gaussian sigma=1.0,43,0.5012,0.631729
+Owl eagle owl wisdom,LSB,Gaussian sigma=1.0,44,0.4964,0.636642
+Owl eagle owl wisdom,LSB,Gaussian sigma=1.0,45,0.4904,0.643009
+Owl eagle owl wisdom,LSB,Gaussian sigma=1.0,46,0.4896,0.641924
+Owl eagle owl wisdom,LSB,JPEG Q=90,42,0.434,0.700109
+Owl eagle owl wisdom,LSB+Hamming74,No Attack,42,0.0,1.0
+Owl eagle owl wisdom,LSB+Hamming74,Bit-Flip 1%,42,0.0004,0.99975
+Owl eagle owl wisdom,LSB+Hamming74,Bit-Flip 1%,43,0.0,1.0
+Owl eagle owl wisdom,LSB+Hamming74,Bit-Flip 1%,44,0.0,1.0
+Owl eagle owl wisdom,LSB+Hamming74,Bit-Flip 1%,45,0.002,0.998751
+Owl eagle owl wisdom,LSB+Hamming74,Bit-Flip 1%,46,0.0012,0.999251
+Owl eagle owl wisdom,LSB+Hamming74,Bit-Flip 3%,42,0.0052,0.99675
+Owl eagle owl wisdom,LSB+Hamming74,Bit-Flip 3%,43,0.0052,0.99675
+Owl eagle owl wisdom,LSB+Hamming74,Bit-Flip 3%,44,0.0072,0.995503
+Owl eagle owl wisdom,LSB+Hamming74,Bit-Flip 3%,45,0.0092,0.994245
+Owl eagle owl wisdom,LSB+Hamming74,Bit-Flip 3%,46,0.0064,0.996004
+Owl eagle owl wisdom,LSB+Hamming74,Bit-Flip 5%,42,0.0164,0.989745
+Owl eagle owl wisdom,LSB+Hamming74,Bit-Flip 5%,43,0.018,0.988705
+Owl eagle owl wisdom,LSB+Hamming74,Bit-Flip 5%,44,0.0216,0.98645
+Owl eagle owl wisdom,LSB+Hamming74,Bit-Flip 5%,45,0.0164,0.989728
+Owl eagle owl wisdom,LSB+Hamming74,Bit-Flip 5%,46,0.0152,0.99049
+Owl eagle owl wisdom,LSB+Hamming74,Salt & Pepper 0.5%,42,0.0,1.0
+Owl eagle owl wisdom,LSB+Hamming74,Salt & Pepper 0.5%,43,0.0048,0.997
+Owl eagle owl wisdom,LSB+Hamming74,Salt & Pepper 0.5%,44,0.0012,0.999251
+Owl eagle owl wisdom,LSB+Hamming74,Salt & Pepper 0.5%,45,0.0036,0.997751
+Owl eagle owl wisdom,LSB+Hamming74,Salt & Pepper 0.5%,46,0.0012,0.999251
+Owl eagle owl wisdom,LSB+Hamming74,Salt & Pepper 1.0%,42,0.0028,0.998251
+Owl eagle owl wisdom,LSB+Hamming74,Salt & Pepper 1.0%,43,0.006,0.996249
+Owl eagle owl wisdom,LSB+Hamming74,Salt & Pepper 1.0%,44,0.008,0.994995
+Owl eagle owl wisdom,LSB+Hamming74,Salt & Pepper 1.0%,45,0.0056,0.996499
+Owl eagle owl wisdom,LSB+Hamming74,Salt & Pepper 1.0%,46,0.0048,0.997002
+Owl eagle owl wisdom,LSB+Hamming74,Gaussian sigma=1.0,42,0.4896,0.641804
+Owl eagle owl wisdom,LSB+Hamming74,Gaussian sigma=1.0,43,0.5064,0.627809
+Owl eagle owl wisdom,LSB+Hamming74,Gaussian sigma=1.0,44,0.4912,0.642139
+Owl eagle owl wisdom,LSB+Hamming74,Gaussian sigma=1.0,45,0.5128,0.624097
+Owl eagle owl wisdom,LSB+Hamming74,Gaussian sigma=1.0,46,0.4908,0.641896
+Owl eagle owl wisdom,LSB+Hamming74,JPEG Q=90,42,0.4548,0.676932
+Sitting animals inside,LSB,No Attack,42,0.0,1.0
+Sitting animals inside,LSB,Bit-Flip 1%,42,0.010146,0.993692
+Sitting animals inside,LSB,Bit-Flip 1%,43,0.009625,0.994015
+Sitting animals inside,LSB,Bit-Flip 1%,44,0.009886,0.993854
+Sitting animals inside,LSB,Bit-Flip 1%,45,0.011316,0.992962
+Sitting animals inside,LSB,Bit-Flip 1%,46,0.010341,0.99357
+Sitting animals inside,LSB,Bit-Flip 3%,42,0.031022,0.980603
+Sitting animals inside,LSB,Bit-Flip 3%,43,0.030892,0.980683
+Sitting animals inside,LSB,Bit-Flip 3%,44,0.029592,0.981501
+Sitting animals inside,LSB,Bit-Flip 3%,45,0.030957,0.980653
+Sitting animals inside,LSB,Bit-Flip 3%,46,0.031803,0.980111
+Sitting animals inside,LSB,Bit-Flip 5%,42,0.050924,0.967988
+Sitting animals inside,LSB,Bit-Flip 5%,43,0.050338,0.968367
+Sitting animals inside,LSB,Bit-Flip 5%,44,0.049168,0.969098
+Sitting animals inside,LSB,Bit-Flip 5%,45,0.051314,0.967747
+Sitting animals inside,LSB,Bit-Flip 5%,46,0.052745,0.966819
+Sitting animals inside,LSB,Salt & Pepper 0.5%,42,0.003577,0.99778
+Sitting animals inside,LSB,Salt & Pepper 0.5%,43,0.001626,0.998991
+Sitting animals inside,LSB,Salt & Pepper 0.5%,44,0.002081,0.998709
+Sitting animals inside,LSB,Salt & Pepper 0.5%,45,0.002927,0.998184
+Sitting animals inside,LSB,Salt & Pepper 0.5%,46,0.003187,0.998022
+Sitting animals inside,LSB,Salt & Pepper 1.0%,42,0.006374,0.996041
+Sitting animals inside,LSB,Salt & Pepper 1.0%,43,0.003252,0.997982
+Sitting animals inside,LSB,Salt & Pepper 1.0%,44,0.004943,0.996931
+Sitting animals inside,LSB,Salt & Pepper 1.0%,45,0.005593,0.996526
+Sitting animals inside,LSB,Salt & Pepper 1.0%,46,0.004943,0.996931
+Sitting animals inside,LSB,Gaussian sigma=1.0,42,0.489919,0.644301
+Sitting animals inside,LSB,Gaussian sigma=1.0,43,0.498764,0.636224
+Sitting animals inside,LSB,Gaussian sigma=1.0,44,0.491285,0.642724
+Sitting animals inside,LSB,Gaussian sigma=1.0,45,0.49174,0.642764
+Sitting animals inside,LSB,Gaussian sigma=1.0,46,0.493171,0.641999
+Sitting animals inside,LSB,JPEG Q=90,42,0.456751,0.678375
+Sitting animals inside,LSB+Hamming74,No Attack,42,0.0,1.0
+Sitting animals inside,LSB+Hamming74,Bit-Flip 1%,42,0.00078,0.999516
+Sitting animals inside,LSB+Hamming74,Bit-Flip 1%,43,0.000195,0.999879
+Sitting animals inside,LSB+Hamming74,Bit-Flip 1%,44,0.001366,0.999153
+Sitting animals inside,LSB+Hamming74,Bit-Flip 1%,45,0.000715,0.999556
+Sitting animals inside,LSB+Hamming74,Bit-Flip 1%,46,0.001431,0.999112
+Sitting animals inside,LSB+Hamming74,Bit-Flip 3%,42,0.00826,0.994867
+Sitting animals inside,LSB+Hamming74,Bit-Flip 3%,43,0.007089,0.995596
+Sitting animals inside,LSB+Hamming74,Bit-Flip 3%,44,0.007739,0.995191
+Sitting animals inside,LSB+Hamming74,Bit-Flip 3%,45,0.007089,0.995596
+Sitting animals inside,LSB+Hamming74,Bit-Flip 3%,46,0.009951,0.993813
+Sitting animals inside,LSB+Hamming74,Bit-Flip 5%,42,0.01795,0.988816
+Sitting animals inside,LSB+Hamming74,Bit-Flip 5%,43,0.01756,0.989059
+Sitting animals inside,LSB+Hamming74,Bit-Flip 5%,44,0.020096,0.987472
+Sitting animals inside,LSB+Hamming74,Bit-Flip 5%,45,0.020486,0.987227
+Sitting animals inside,LSB+Hamming74,Bit-Flip 5%,46,0.021267,0.986733
+Sitting animals inside,LSB+Hamming74,Salt & Pepper 0.5%,42,0.003187,0.998022
+Sitting animals inside,LSB+Hamming74,Salt & Pepper 0.5%,43,0.001691,0.998951
+Sitting animals inside,LSB+Hamming74,Salt & Pepper 0.5%,44,0.002927,0.998184
+Sitting animals inside,LSB+Hamming74,Salt & Pepper 0.5%,45,0.003317,0.997941
+Sitting animals inside,LSB+Hamming74,Salt & Pepper 0.5%,46,0.003187,0.998022
+Sitting animals inside,LSB+Hamming74,Salt & Pepper 1.0%,42,0.005333,0.996688
+Sitting animals inside,LSB+Hamming74,Salt & Pepper 1.0%,43,0.003902,0.997578
+Sitting animals inside,LSB+Hamming74,Salt & Pepper 1.0%,44,0.006504,0.99596
+Sitting animals inside,LSB+Hamming74,Salt & Pepper 1.0%,45,0.007479,0.995353
+Sitting animals inside,LSB+Hamming74,Salt & Pepper 1.0%,46,0.005528,0.996567
+Sitting animals inside,LSB+Hamming74,Gaussian sigma=1.0,42,0.486082,0.647985
+Sitting animals inside,LSB+Hamming74,Gaussian sigma=1.0,43,0.489854,0.644284
+Sitting animals inside,LSB+Hamming74,Gaussian sigma=1.0,44,0.500065,0.634805
+Sitting animals inside,LSB+Hamming74,Gaussian sigma=1.0,45,0.496098,0.638116
+Sitting animals inside,LSB+Hamming74,Gaussian sigma=1.0,46,0.488228,0.645449
+Sitting animals inside,LSB+Hamming74,JPEG Q=90,42,0.44732,0.685422
+Bouquet young animal ostrich,LSB,No Attack,42,0.0,1.0
+Bouquet young animal ostrich,LSB,Bit-Flip 1%,42,0.00891,0.994462
+Bouquet young animal ostrich,LSB,Bit-Flip 1%,43,0.008975,0.994423
+Bouquet young animal ostrich,LSB,Bit-Flip 1%,44,0.010341,0.993571
+Bouquet young animal ostrich,LSB,Bit-Flip 1%,45,0.009625,0.994016
+Bouquet young animal ostrich,LSB,Bit-Flip 1%,46,0.010211,0.993652
+Bouquet young animal ostrich,LSB,Bit-Flip 3%,42,0.028746,0.982039
+Bouquet young animal ostrich,LSB,Bit-Flip 3%,43,0.028941,0.981923
+Bouquet young animal ostrich,LSB,Bit-Flip 3%,44,0.030112,0.981184
+Bouquet young animal ostrich,LSB,Bit-Flip 3%,45,0.027445,0.982859
+Bouquet young animal ostrich,LSB,Bit-Flip 3%,46,0.029527,0.981546
+Bouquet young animal ostrich,LSB,Bit-Flip 5%,42,0.048387,0.96961
+Bouquet young animal ostrich,LSB,Bit-Flip 5%,43,0.049818,0.968705
+Bouquet young animal ostrich,LSB,Bit-Flip 5%,44,0.049623,0.968834
+Bouquet young animal ostrich,LSB,Bit-Flip 5%,45,0.047932,0.969891
+Bouquet young animal ostrich,LSB,Bit-Flip 5%,46,0.049883,0.968657
+Bouquet young animal ostrich,LSB,Salt & Pepper 0.5%,42,0.001561,0.999032
+Bouquet young animal ostrich,LSB,Salt & Pepper 0.5%,43,0.002601,0.998386
+Bouquet young animal ostrich,LSB,Salt & Pepper 0.5%,44,0.002536,0.998426
+Bouquet young animal ostrich,LSB,Salt & Pepper 0.5%,45,0.001626,0.998991
+Bouquet young animal ostrich,LSB,Salt & Pepper 0.5%,46,0.003772,0.997658
+Bouquet young animal ostrich,LSB,Salt & Pepper 1.0%,42,0.004292,0.997336
+Bouquet young animal ostrich,LSB,Salt & Pepper 1.0%,43,0.004422,0.997256
+Bouquet young animal ostrich,LSB,Salt & Pepper 1.0%,44,0.005528,0.996567
+Bouquet young animal ostrich,LSB,Salt & Pepper 1.0%,45,0.003057,0.998103
+Bouquet young animal ostrich,LSB,Salt & Pepper 1.0%,46,0.004553,0.997173
+Bouquet young animal ostrich,LSB,Gaussian sigma=1.0,42,0.493431,0.640841
+Bouquet young animal ostrich,LSB,Gaussian sigma=1.0,43,0.501301,0.633702
+Bouquet young animal ostrich,LSB,Gaussian sigma=1.0,44,0.495447,0.639036
+Bouquet young animal ostrich,LSB,Gaussian sigma=1.0,45,0.493887,0.6403
+Bouquet young animal ostrich,LSB,Gaussian sigma=1.0,46,0.496293,0.637991
+Bouquet young animal ostrich,LSB,JPEG Q=90,42,0.491545,0.642195
+Bouquet young animal ostrich,LSB+Hamming74,No Attack,42,0.0,1.0
+Bouquet young animal ostrich,LSB+Hamming74,Bit-Flip 1%,42,0.000976,0.999395
+Bouquet young animal ostrich,LSB+Hamming74,Bit-Flip 1%,43,0.00026,0.999839
+Bouquet young animal ostrich,LSB+Hamming74,Bit-Flip 1%,44,0.00026,0.999839
+Bouquet young animal ostrich,LSB+Hamming74,Bit-Flip 1%,45,0.00078,0.999516
+Bouquet young animal ostrich,LSB+Hamming74,Bit-Flip 1%,46,0.000715,0.999556
+Bouquet young animal ostrich,LSB+Hamming74,Bit-Flip 3%,42,0.006959,0.995678
+Bouquet young animal ostrich,LSB+Hamming74,Bit-Flip 3%,43,0.005333,0.996689
+Bouquet young animal ostrich,LSB+Hamming74,Bit-Flip 3%,44,0.007089,0.995596
+Bouquet young animal ostrich,LSB+Hamming74,Bit-Flip 3%,45,0.005398,0.996649
+Bouquet young animal ostrich,LSB+Hamming74,Bit-Flip 3%,46,0.007219,0.995515
+Bouquet young animal ostrich,LSB+Hamming74,Bit-Flip 5%,42,0.018535,0.988452
+Bouquet young animal ostrich,LSB+Hamming74,Bit-Flip 5%,43,0.01873,0.988324
+Bouquet young animal ostrich,LSB+Hamming74,Bit-Flip 5%,44,0.019316,0.98796
+Bouquet young animal ostrich,LSB+Hamming74,Bit-Flip 5%,45,0.017625,0.989026
+Bouquet young animal ostrich,LSB+Hamming74,Bit-Flip 5%,46,0.019056,0.988121
+Bouquet young animal ostrich,LSB+Hamming74,Salt & Pepper 0.5%,42,0.002862,0.998224
+Bouquet young animal ostrich,LSB+Hamming74,Salt & Pepper 0.5%,43,0.002536,0.998426
+Bouquet young animal ostrich,LSB+Hamming74,Salt & Pepper 0.5%,44,0.003382,0.997901
+Bouquet young animal ostrich,LSB+Hamming74,Salt & Pepper 0.5%,45,0.002146,0.998668
+Bouquet young animal ostrich,LSB+Hamming74,Salt & Pepper 0.5%,46,0.003447,0.997861
+Bouquet young animal ostrich,LSB+Hamming74,Salt & Pepper 1.0%,42,0.005788,0.996406
+Bouquet young animal ostrich,LSB+Hamming74,Salt & Pepper 1.0%,43,0.005008,0.996892
+Bouquet young animal ostrich,LSB+Hamming74,Salt & Pepper 1.0%,44,0.005723,0.996446
+Bouquet young animal ostrich,LSB+Hamming74,Salt & Pepper 1.0%,45,0.004162,0.997416
+Bouquet young animal ostrich,LSB+Hamming74,Salt & Pepper 1.0%,46,0.006113,0.996203
+Bouquet young animal ostrich,LSB+Hamming74,Gaussian sigma=1.0,42,0.498439,0.63649
+Bouquet young animal ostrich,LSB+Hamming74,Gaussian sigma=1.0,43,0.500976,0.63373
+Bouquet young animal ostrich,LSB+Hamming74,Gaussian sigma=1.0,44,0.496683,0.638194
+Bouquet young animal ostrich,LSB+Hamming74,Gaussian sigma=1.0,45,0.496553,0.637806
+Bouquet young animal ostrich,LSB+Hamming74,Gaussian sigma=1.0,46,0.493561,0.640565
+Bouquet young animal ostrich,LSB+Hamming74,JPEG Q=90,42,0.50078,0.635676
+Canada geese,LSB,No Attack,42,0.0,1.0
+Canada geese,LSB,Bit-Flip 1%,42,0.010471,0.993489
+Canada geese,LSB,Bit-Flip 1%,43,0.00982,0.993894
+Canada geese,LSB,Bit-Flip 1%,44,0.008845,0.994503
+Canada geese,LSB,Bit-Flip 1%,45,0.00904,0.994381
+Canada geese,LSB,Bit-Flip 1%,46,0.008975,0.994423
+Canada geese,LSB,Bit-Flip 3%,42,0.029331,0.981669
+Canada geese,LSB,Bit-Flip 3%,43,0.029266,0.981708
+Canada geese,LSB,Bit-Flip 3%,44,0.027185,0.983026
+Canada geese,LSB,Bit-Flip 3%,45,0.029722,0.981422
+Canada geese,LSB,Bit-Flip 3%,46,0.02751,0.982817
+Canada geese,LSB,Bit-Flip 5%,42,0.046176,0.971016
+Canada geese,LSB,Bit-Flip 5%,43,0.050403,0.968316
+Canada geese,LSB,Bit-Flip 5%,44,0.047347,0.970273
+Canada geese,LSB,Bit-Flip 5%,45,0.050273,0.968394
+Canada geese,LSB,Bit-Flip 5%,46,0.047412,0.970223
+Canada geese,LSB,Salt & Pepper 0.5%,42,0.001951,0.99879
+Canada geese,LSB,Salt & Pepper 0.5%,43,0.002081,0.998709
+Canada geese,LSB,Salt & Pepper 0.5%,44,0.002211,0.998628
+Canada geese,LSB,Salt & Pepper 0.5%,45,0.002406,0.998507
+Canada geese,LSB,Salt & Pepper 0.5%,46,0.002536,0.998427
+Canada geese,LSB,Salt & Pepper 1.0%,42,0.004618,0.997135
+Canada geese,LSB,Salt & Pepper 1.0%,43,0.004488,0.997214
+Canada geese,LSB,Salt & Pepper 1.0%,44,0.005203,0.996769
+Canada geese,LSB,Salt & Pepper 1.0%,45,0.003967,0.997537
+Canada geese,LSB,Salt & Pepper 1.0%,46,0.005463,0.996609
+Canada geese,LSB,Gaussian sigma=1.0,42,0.489464,0.643865
+Canada geese,LSB,Gaussian sigma=1.0,43,0.499089,0.635289
+Canada geese,LSB,Gaussian sigma=1.0,44,0.507934,0.62761
+Canada geese,LSB,Gaussian sigma=1.0,45,0.502081,0.633829
+Canada geese,LSB,Gaussian sigma=1.0,46,0.493822,0.639267
+Canada geese,LSB,JPEG Q=90,42,0.497334,0.637763
+Canada geese,LSB+Hamming74,No Attack,42,0.0,1.0
+Canada geese,LSB+Hamming74,Bit-Flip 1%,42,0.001041,0.999355
+Canada geese,LSB+Hamming74,Bit-Flip 1%,43,0.001366,0.999153
+Canada geese,LSB+Hamming74,Bit-Flip 1%,44,0.000976,0.999395
+Canada geese,LSB+Hamming74,Bit-Flip 1%,45,0.000845,0.999476
+Canada geese,LSB+Hamming74,Bit-Flip 1%,46,0.00039,0.999758
+Canada geese,LSB+Hamming74,Bit-Flip 3%,42,0.007674,0.995232
+Canada geese,LSB+Hamming74,Bit-Flip 3%,43,0.007544,0.995313
+Canada geese,LSB+Hamming74,Bit-Flip 3%,44,0.006113,0.996203
+Canada geese,LSB+Hamming74,Bit-Flip 3%,45,0.007934,0.99507
+Canada geese,LSB+Hamming74,Bit-Flip 3%,46,0.006894,0.995719
+Canada geese,LSB+Hamming74,Bit-Flip 5%,42,0.018535,0.98845
+Canada geese,LSB+Hamming74,Bit-Flip 5%,43,0.020682,0.987109
+Canada geese,LSB+Hamming74,Bit-Flip 5%,44,0.016584,0.989671
+Canada geese,LSB+Hamming74,Bit-Flip 5%,45,0.019901,0.987594
+Canada geese,LSB+Hamming74,Bit-Flip 5%,46,0.01769,0.988985
+Canada geese,LSB+Hamming74,Salt & Pepper 0.5%,42,0.003122,0.998063
+Canada geese,LSB+Hamming74,Salt & Pepper 0.5%,43,0.003512,0.997821
+Canada geese,LSB+Hamming74,Salt & Pepper 0.5%,44,0.002992,0.998143
+Canada geese,LSB+Hamming74,Salt & Pepper 0.5%,45,0.002601,0.998386
+Canada geese,LSB+Hamming74,Salt & Pepper 0.5%,46,0.002601,0.998386
+Canada geese,LSB+Hamming74,Salt & Pepper 1.0%,42,0.005853,0.996367
+Canada geese,LSB+Hamming74,Salt & Pepper 1.0%,43,0.006374,0.996041
+Canada geese,LSB+Hamming74,Salt & Pepper 1.0%,44,0.006178,0.996163
+Canada geese,LSB+Hamming74,Salt & Pepper 1.0%,45,0.003902,0.997578
+Canada geese,LSB+Hamming74,Salt & Pepper 1.0%,46,0.005073,0.99685
+Canada geese,LSB+Hamming74,Gaussian sigma=1.0,42,0.498049,0.636659
+Canada geese,LSB+Hamming74,Gaussian sigma=1.0,43,0.4907,0.643827
+Canada geese,LSB+Hamming74,Gaussian sigma=1.0,44,0.501041,0.634646
+Canada geese,LSB+Hamming74,Gaussian sigma=1.0,45,0.498244,0.635576
+Canada geese,LSB+Hamming74,Gaussian sigma=1.0,46,0.49935,0.635241
+Canada geese,LSB+Hamming74,JPEG Q=90,42,0.493301,0.640692
+Crane bird,LSB,No Attack,42,0.0,1.0
+Crane bird,LSB,Bit-Flip 1%,42,0.01125,0.992886
+Crane bird,LSB,Bit-Flip 1%,43,0.008906,0.994374
+Crane bird,LSB,Bit-Flip 1%,44,0.009531,0.993977
+Crane bird,LSB,Bit-Flip 1%,45,0.011875,0.992489
+Crane bird,LSB,Bit-Flip 1%,46,0.010313,0.993483
+Crane bird,LSB,Bit-Flip 3%,42,0.030781,0.98044
+Crane bird,LSB,Bit-Flip 3%,43,0.028906,0.98164
+Crane bird,LSB,Bit-Flip 3%,44,0.029844,0.981046
+Crane bird,LSB,Bit-Flip 3%,45,0.034844,0.977815
+Crane bird,LSB,Bit-Flip 3%,46,0.031406,0.980049
+Crane bird,LSB,Bit-Flip 5%,42,0.054062,0.965457
+Crane bird,LSB,Bit-Flip 5%,43,0.05125,0.967265
+Crane bird,LSB,Bit-Flip 5%,44,0.050937,0.967491
+Crane bird,LSB,Bit-Flip 5%,45,0.056094,0.964095
+Crane bird,LSB,Bit-Flip 5%,46,0.051562,0.967084
+Crane bird,LSB,Salt & Pepper 0.5%,42,0.003438,0.997832
+Crane bird,LSB,Salt & Pepper 0.5%,43,0.002188,0.99862
+Crane bird,LSB,Salt & Pepper 0.5%,44,0.003281,0.99793
+Crane bird,LSB,Salt & Pepper 0.5%,45,0.001875,0.998817
+Crane bird,LSB,Salt & Pepper 0.5%,46,0.002969,0.998127
+Crane bird,LSB,Salt & Pepper 1.0%,42,0.005313,0.996647
+Crane bird,LSB,Salt & Pepper 1.0%,43,0.005469,0.99655
+Crane bird,LSB,Salt & Pepper 1.0%,44,0.005938,0.996254
+Crane bird,LSB,Salt & Pepper 1.0%,45,0.004687,0.997041
+Crane bird,LSB,Salt & Pepper 1.0%,46,0.004375,0.99724
+Crane bird,LSB,Gaussian sigma=1.0,42,0.493125,0.63629
+Crane bird,LSB,Gaussian sigma=1.0,43,0.486406,0.642248
+Crane bird,LSB,Gaussian sigma=1.0,44,0.497969,0.63041
+Crane bird,LSB,Gaussian sigma=1.0,45,0.491875,0.635741
+Crane bird,LSB,Gaussian sigma=1.0,46,0.496406,0.633779
+Crane bird,LSB,JPEG Q=90,42,0.495312,0.635228
+Crane bird,LSB+Hamming74,No Attack,42,0.0,1.0
+Crane bird,LSB+Hamming74,Bit-Flip 1%,42,0.001563,0.999015
+Crane bird,LSB+Hamming74,Bit-Flip 1%,43,0.000625,0.999606
+Crane bird,LSB+Hamming74,Bit-Flip 1%,44,0.001406,0.999114
+Crane bird,LSB+Hamming74,Bit-Flip 1%,45,0.000625,0.999606
+Crane bird,LSB+Hamming74,Bit-Flip 1%,46,0.00125,0.999212
+Crane bird,LSB+Hamming74,Bit-Flip 3%,42,0.006719,0.995758
+Crane bird,LSB+Hamming74,Bit-Flip 3%,43,0.009375,0.994075
+Crane bird,LSB+Hamming74,Bit-Flip 3%,44,0.009844,0.993779
+Crane bird,LSB+Hamming74,Bit-Flip 3%,45,0.009062,0.994278
+Crane bird,LSB+Hamming74,Bit-Flip 3%,46,0.005781,0.99635
+Crane bird,LSB+Hamming74,Bit-Flip 5%,42,0.019375,0.987722
+Crane bird,LSB+Hamming74,Bit-Flip 5%,43,0.022031,0.986029
+Crane bird,LSB+Hamming74,Bit-Flip 5%,44,0.024688,0.984354
+Crane bird,LSB+Hamming74,Bit-Flip 5%,45,0.019062,0.987927
+Crane bird,LSB+Hamming74,Bit-Flip 5%,46,0.02,0.987321
+Crane bird,LSB+Hamming74,Salt & Pepper 0.5%,42,0.002969,0.998127
+Crane bird,LSB+Hamming74,Salt & Pepper 0.5%,43,0.002812,0.998226
+Crane bird,LSB+Hamming74,Salt & Pepper 0.5%,44,0.002812,0.998226
+Crane bird,LSB+Hamming74,Salt & Pepper 0.5%,45,0.001094,0.99931
+Crane bird,LSB+Hamming74,Salt & Pepper 0.5%,46,0.001719,0.998916
+Crane bird,LSB+Hamming74,Salt & Pepper 1.0%,42,0.005625,0.996449
+Crane bird,LSB+Hamming74,Salt & Pepper 1.0%,43,0.006094,0.996153
+Crane bird,LSB+Hamming74,Salt & Pepper 1.0%,44,0.004375,0.997239
+Crane bird,LSB+Hamming74,Salt & Pepper 1.0%,45,0.003594,0.997732
+Crane bird,LSB+Hamming74,Salt & Pepper 1.0%,46,0.00375,0.997634
+Crane bird,LSB+Hamming74,Gaussian sigma=1.0,42,0.498125,0.631833
+Crane bird,LSB+Hamming74,Gaussian sigma=1.0,43,0.488438,0.639496
+Crane bird,LSB+Hamming74,Gaussian sigma=1.0,44,0.497031,0.631359
+Crane bird,LSB+Hamming74,Gaussian sigma=1.0,45,0.495937,0.632606
+Crane bird,LSB+Hamming74,Gaussian sigma=1.0,46,0.495937,0.632857
+Crane bird,LSB+Hamming74,JPEG Q=90,42,0.496406,0.634189
+Cat feline furry pet,LSB,No Attack,42,0.0,1.0
+Cat feline furry pet,LSB,Bit-Flip 1%,42,0.010625,0.99328
+Cat feline furry pet,LSB,Bit-Flip 1%,43,0.01,0.99368
+Cat feline furry pet,LSB,Bit-Flip 1%,44,0.01,0.993678
+Cat feline furry pet,LSB,Bit-Flip 1%,45,0.009062,0.994274
+Cat feline furry pet,LSB,Bit-Flip 1%,46,0.011562,0.992688
+Cat feline furry pet,LSB,Bit-Flip 3%,42,0.03125,0.980124
+Cat feline furry pet,LSB,Bit-Flip 3%,43,0.03,0.980933
+Cat feline furry pet,LSB,Bit-Flip 3%,44,0.028281,0.982031
+Cat feline furry pet,LSB,Bit-Flip 3%,45,0.025313,0.983936
+Cat feline furry pet,LSB,Bit-Flip 3%,46,0.0325,0.97934
+Cat feline furry pet,LSB,Bit-Flip 5%,42,0.05125,0.967217
+Cat feline furry pet,LSB,Bit-Flip 5%,43,0.050937,0.967446
+Cat feline furry pet,LSB,Bit-Flip 5%,44,0.049531,0.968332
+Cat feline furry pet,LSB,Bit-Flip 5%,45,0.0475,0.969678
+Cat feline furry pet,LSB,Bit-Flip 5%,46,0.052344,0.966559
+Cat feline furry pet,LSB,Salt & Pepper 0.5%,42,0.002188,0.99862
+Cat feline furry pet,LSB,Salt & Pepper 0.5%,43,0.002969,0.998127
+Cat feline furry pet,LSB,Salt & Pepper 0.5%,44,0.003594,0.997735
+Cat feline furry pet,LSB,Salt & Pepper 0.5%,45,0.003438,0.997831
+Cat feline furry pet,LSB,Salt & Pepper 0.5%,46,0.001406,0.999113
+Cat feline furry pet,LSB,Salt & Pepper 1.0%,42,0.004844,0.996942
+Cat feline furry pet,LSB,Salt & Pepper 1.0%,43,0.005781,0.99635
+Cat feline furry pet,LSB,Salt & Pepper 1.0%,44,0.005313,0.99665
+Cat feline furry pet,LSB,Salt & Pepper 1.0%,45,0.00625,0.996052
+Cat feline furry pet,LSB,Salt & Pepper 1.0%,46,0.004375,0.997239
+Cat feline furry pet,LSB,Gaussian sigma=1.0,42,0.487031,0.6423
+Cat feline furry pet,LSB,Gaussian sigma=1.0,43,0.48875,0.639838
+Cat feline furry pet,LSB,Gaussian sigma=1.0,44,0.504531,0.625273
+Cat feline furry pet,LSB,Gaussian sigma=1.0,45,0.484687,0.643185
+Cat feline furry pet,LSB,Gaussian sigma=1.0,46,0.491406,0.637521
+Cat feline furry pet,LSB,JPEG Q=90,42,0.510938,0.618328
+Cat feline furry pet,LSB+Hamming74,No Attack,42,0.0,1.0
+Cat feline furry pet,LSB+Hamming74,Bit-Flip 1%,42,0.000156,0.999901
+Cat feline furry pet,LSB+Hamming74,Bit-Flip 1%,43,0.000156,0.999901
+Cat feline furry pet,LSB+Hamming74,Bit-Flip 1%,44,0.001719,0.998917
+Cat feline furry pet,LSB+Hamming74,Bit-Flip 1%,45,0.002812,0.998226
+Cat feline furry pet,LSB+Hamming74,Bit-Flip 1%,46,0.000625,0.999606
+Cat feline furry pet,LSB+Hamming74,Bit-Flip 3%,42,0.005313,0.996647
+Cat feline furry pet,LSB+Hamming74,Bit-Flip 3%,43,0.011406,0.992788
+Cat feline furry pet,LSB+Hamming74,Bit-Flip 3%,44,0.008906,0.994375
+Cat feline furry pet,LSB+Hamming74,Bit-Flip 3%,45,0.008281,0.994768
+Cat feline furry pet,LSB+Hamming74,Bit-Flip 3%,46,0.0075,0.995262
+Cat feline furry pet,LSB+Hamming74,Bit-Flip 5%,42,0.017344,0.989015
+Cat feline furry pet,LSB+Hamming74,Bit-Flip 5%,43,0.02625,0.983329
+Cat feline furry pet,LSB+Hamming74,Bit-Flip 5%,44,0.020625,0.986944
+Cat feline furry pet,LSB+Hamming74,Bit-Flip 5%,45,0.019531,0.987622
+Cat feline furry pet,LSB+Hamming74,Bit-Flip 5%,46,0.022812,0.985533
+Cat feline furry pet,LSB+Hamming74,Salt & Pepper 0.5%,42,0.0025,0.998423
+Cat feline furry pet,LSB+Hamming74,Salt & Pepper 0.5%,43,0.002812,0.998226
+Cat feline furry pet,LSB+Hamming74,Salt & Pepper 0.5%,44,0.000781,0.999507
+Cat feline furry pet,LSB+Hamming74,Salt & Pepper 0.5%,45,0.00375,0.997634
+Cat feline furry pet,LSB+Hamming74,Salt & Pepper 0.5%,46,0.001563,0.999015
+Cat feline furry pet,LSB+Hamming74,Salt & Pepper 1.0%,42,0.003594,0.997732
+Cat feline furry pet,LSB+Hamming74,Salt & Pepper 1.0%,43,0.006094,0.996151
+Cat feline furry pet,LSB+Hamming74,Salt & Pepper 1.0%,44,0.003594,0.997732
+Cat feline furry pet,LSB+Hamming74,Salt & Pepper 1.0%,45,0.007969,0.994966
+Cat feline furry pet,LSB+Hamming74,Salt & Pepper 1.0%,46,0.005156,0.996745
+Cat feline furry pet,LSB+Hamming74,Gaussian sigma=1.0,42,0.490156,0.637426
+Cat feline furry pet,LSB+Hamming74,Gaussian sigma=1.0,43,0.491719,0.637524
+Cat feline furry pet,LSB+Hamming74,Gaussian sigma=1.0,44,0.500781,0.628317
+Cat feline furry pet,LSB+Hamming74,Gaussian sigma=1.0,45,0.484375,0.643431
+Cat feline furry pet,LSB+Hamming74,Gaussian sigma=1.0,46,0.494844,0.632905
+Cat feline furry pet,LSB+Hamming74,JPEG Q=90,42,0.506719,0.62269
+Dog puppy cute,LSB,No Attack,42,0.0,1.0
+Dog puppy cute,LSB,Bit-Flip 1%,42,0.008125,0.994867
+Dog puppy cute,LSB,Bit-Flip 1%,43,0.010781,0.993183
+Dog puppy cute,LSB,Bit-Flip 1%,44,0.010625,0.993283
+Dog puppy cute,LSB,Bit-Flip 1%,45,0.007969,0.994965
+Dog puppy cute,LSB,Bit-Flip 1%,46,0.009844,0.993779
+Dog puppy cute,LSB,Bit-Flip 3%,42,0.028125,0.98215
+Dog puppy cute,LSB,Bit-Flip 3%,43,0.034219,0.978224
+Dog puppy cute,LSB,Bit-Flip 3%,44,0.033125,0.97894
+Dog puppy cute,LSB,Bit-Flip 3%,45,0.026875,0.982932
+Dog puppy cute,LSB,Bit-Flip 3%,46,0.0325,0.979336
+Dog puppy cute,LSB,Bit-Flip 5%,42,0.048281,0.969192
+Dog puppy cute,LSB,Bit-Flip 5%,43,0.053281,0.965913
+Dog puppy cute,LSB,Bit-Flip 5%,44,0.056094,0.964101
+Dog puppy cute,LSB,Bit-Flip 5%,45,0.0475,0.969651
+Dog puppy cute,LSB,Bit-Flip 5%,46,0.054375,0.965243
+Dog puppy cute,LSB,Salt & Pepper 0.5%,42,0.0025,0.998424
+Dog puppy cute,LSB,Salt & Pepper 0.5%,43,0.004063,0.997436
+Dog puppy cute,LSB,Salt & Pepper 0.5%,44,0.003594,0.997733
+Dog puppy cute,LSB,Salt & Pepper 0.5%,45,0.001406,0.999113
+Dog puppy cute,LSB,Salt & Pepper 0.5%,46,0.002344,0.998521
+Dog puppy cute,LSB,Salt & Pepper 1.0%,42,0.005156,0.996748
+Dog puppy cute,LSB,Salt & Pepper 1.0%,43,0.005625,0.996449
+Dog puppy cute,LSB,Salt & Pepper 1.0%,44,0.007188,0.995463
+Dog puppy cute,LSB,Salt & Pepper 1.0%,45,0.004531,0.997142
+Dog puppy cute,LSB,Salt & Pepper 1.0%,46,0.005625,0.996448
+Dog puppy cute,LSB,Gaussian sigma=1.0,42,0.501563,0.627873
+Dog puppy cute,LSB,Gaussian sigma=1.0,43,0.498125,0.633227
+Dog puppy cute,LSB,Gaussian sigma=1.0,44,0.488594,0.638861
+Dog puppy cute,LSB,Gaussian sigma=1.0,45,0.49875,0.63232
+Dog puppy cute,LSB,Gaussian sigma=1.0,46,0.494688,0.634
+Dog puppy cute,LSB,JPEG Q=90,42,0.461406,0.667424
+Dog puppy cute,LSB+Hamming74,No Attack,42,0.0,1.0
+Dog puppy cute,LSB+Hamming74,Bit-Flip 1%,42,0.000313,0.999803
+Dog puppy cute,LSB+Hamming74,Bit-Flip 1%,43,0.000781,0.999507
+Dog puppy cute,LSB+Hamming74,Bit-Flip 1%,44,0.000313,0.999803
+Dog puppy cute,LSB+Hamming74,Bit-Flip 1%,45,0.000625,0.999606
+Dog puppy cute,LSB+Hamming74,Bit-Flip 1%,46,0.000937,0.999409
+Dog puppy cute,LSB+Hamming74,Bit-Flip 3%,42,0.005469,0.996547
+Dog puppy cute,LSB+Hamming74,Bit-Flip 3%,43,0.009844,0.993779
+Dog puppy cute,LSB+Hamming74,Bit-Flip 3%,44,0.008438,0.994667
+Dog puppy cute,LSB+Hamming74,Bit-Flip 3%,45,0.0075,0.995262
+Dog puppy cute,LSB+Hamming74,Bit-Flip 3%,46,0.009531,0.99398
+Dog puppy cute,LSB+Hamming74,Bit-Flip 5%,42,0.016406,0.989608
+Dog puppy cute,LSB+Hamming74,Bit-Flip 5%,43,0.022031,0.986024
+Dog puppy cute,LSB+Hamming74,Bit-Flip 5%,44,0.024063,0.984724
+Dog puppy cute,LSB+Hamming74,Bit-Flip 5%,45,0.01875,0.988125
+Dog puppy cute,LSB+Hamming74,Bit-Flip 5%,46,0.023438,0.985144
+Dog puppy cute,LSB+Hamming74,Salt & Pepper 0.5%,42,0.002969,0.998127
+Dog puppy cute,LSB+Hamming74,Salt & Pepper 0.5%,43,0.003125,0.998028
+Dog puppy cute,LSB+Hamming74,Salt & Pepper 0.5%,44,0.004844,0.996944
+Dog puppy cute,LSB+Hamming74,Salt & Pepper 0.5%,45,0.003438,0.997831
+Dog puppy cute,LSB+Hamming74,Salt & Pepper 0.5%,46,0.001563,0.999014
+Dog puppy cute,LSB+Hamming74,Salt & Pepper 1.0%,42,0.005,0.996845
+Dog puppy cute,LSB+Hamming74,Salt & Pepper 1.0%,43,0.005781,0.99635
+Dog puppy cute,LSB+Hamming74,Salt & Pepper 1.0%,44,0.008281,0.994769
+Dog puppy cute,LSB+Hamming74,Salt & Pepper 1.0%,45,0.005781,0.99635
+Dog puppy cute,LSB+Hamming74,Salt & Pepper 1.0%,46,0.004531,0.99714
+Dog puppy cute,LSB+Hamming74,Gaussian sigma=1.0,42,0.4975,0.632481
+Dog puppy cute,LSB+Hamming74,Gaussian sigma=1.0,43,0.495625,0.634115
+Dog puppy cute,LSB+Hamming74,Gaussian sigma=1.0,44,0.498437,0.629759
+Dog puppy cute,LSB+Hamming74,Gaussian sigma=1.0,45,0.505313,0.626413
+Dog puppy cute,LSB+Hamming74,Gaussian sigma=1.0,46,0.491406,0.63802
+Dog puppy cute,LSB+Hamming74,JPEG Q=90,42,0.466562,0.662588
+Common redstart bird garden,LSB,No Attack,42,0.0,1.0
+Common redstart bird garden,LSB,Bit-Flip 1%,42,0.0124,0.992238
+Common redstart bird garden,LSB,Bit-Flip 1%,43,0.006,0.996249
+Common redstart bird garden,LSB,Bit-Flip 1%,44,0.012,0.992493
+Common redstart bird garden,LSB,Bit-Flip 1%,45,0.0096,0.993995
+Common redstart bird garden,LSB,Bit-Flip 1%,46,0.0108,0.993237
+Common redstart bird garden,LSB,Bit-Flip 3%,42,0.0364,0.977101
+Common redstart bird garden,LSB,Bit-Flip 3%,43,0.0216,0.986441
+Common redstart bird garden,LSB,Bit-Flip 3%,44,0.0336,0.978854
+Common redstart bird garden,LSB,Bit-Flip 3%,45,0.0288,0.981888
+Common redstart bird garden,LSB,Bit-Flip 3%,46,0.0324,0.979594
+Common redstart bird garden,LSB,Bit-Flip 5%,42,0.054,0.965867
+Common redstart bird garden,LSB,Bit-Flip 5%,43,0.0424,0.973228
+Common redstart bird garden,LSB,Bit-Flip 5%,44,0.0552,0.965043
+Common redstart bird garden,LSB,Bit-Flip 5%,45,0.0488,0.969164
+Common redstart bird garden,LSB,Bit-Flip 5%,46,0.052,0.967088
+Common redstart bird garden,LSB,Salt & Pepper 0.5%,42,0.0012,0.999251
+Common redstart bird garden,LSB,Salt & Pepper 0.5%,43,0.0008,0.999501
+Common redstart bird garden,LSB,Salt & Pepper 0.5%,44,0.0036,0.997751
+Common redstart bird garden,LSB,Salt & Pepper 0.5%,45,0.0028,0.998251
+Common redstart bird garden,LSB,Salt & Pepper 0.5%,46,0.0048,0.997
+Common redstart bird garden,LSB,Salt & Pepper 1.0%,42,0.004,0.997501
+Common redstart bird garden,LSB,Salt & Pepper 1.0%,43,0.0024,0.998503
+Common redstart bird garden,LSB,Salt & Pepper 1.0%,44,0.0064,0.995998
+Common redstart bird garden,LSB,Salt & Pepper 1.0%,45,0.0068,0.995747
+Common redstart bird garden,LSB,Salt & Pepper 1.0%,46,0.006,0.996249
+Common redstart bird garden,LSB,Gaussian sigma=1.0,42,0.498,0.635385
+Common redstart bird garden,LSB,Gaussian sigma=1.0,43,0.4944,0.638896
+Common redstart bird garden,LSB,Gaussian sigma=1.0,44,0.4908,0.641773
+Common redstart bird garden,LSB,Gaussian sigma=1.0,45,0.502,0.629717
+Common redstart bird garden,LSB,Gaussian sigma=1.0,46,0.4908,0.639364
+Common redstart bird garden,LSB,JPEG Q=90,42,0.476,0.656905
+Common redstart bird garden,LSB+Hamming74,No Attack,42,0.0,1.0
+Common redstart bird garden,LSB+Hamming74,Bit-Flip 1%,42,0.0016,0.999001
+Common redstart bird garden,LSB+Hamming74,Bit-Flip 1%,43,0.0012,0.999251
+Common redstart bird garden,LSB+Hamming74,Bit-Flip 1%,44,0.0012,0.999251
+Common redstart bird garden,LSB+Hamming74,Bit-Flip 1%,45,0.0012,0.999251
+Common redstart bird garden,LSB+Hamming74,Bit-Flip 1%,46,0.0,1.0
+Common redstart bird garden,LSB+Hamming74,Bit-Flip 3%,42,0.01,0.993742
+Common redstart bird garden,LSB+Hamming74,Bit-Flip 3%,43,0.0064,0.995998
+Common redstart bird garden,LSB+Hamming74,Bit-Flip 3%,44,0.0128,0.991988
+Common redstart bird garden,LSB+Hamming74,Bit-Flip 3%,45,0.0056,0.996499
+Common redstart bird garden,LSB+Hamming74,Bit-Flip 3%,46,0.008,0.995003
+Common redstart bird garden,LSB+Hamming74,Bit-Flip 5%,42,0.0236,0.985184
+Common redstart bird garden,LSB+Hamming74,Bit-Flip 5%,43,0.0192,0.987956
+Common redstart bird garden,LSB+Hamming74,Bit-Flip 5%,44,0.0268,0.98317
+Common redstart bird garden,LSB+Hamming74,Bit-Flip 5%,45,0.0188,0.988203
+Common redstart bird garden,LSB+Hamming74,Bit-Flip 5%,46,0.0224,0.985963
+Common redstart bird garden,LSB+Hamming74,Salt & Pepper 0.5%,42,0.002,0.998751
+Common redstart bird garden,LSB+Hamming74,Salt & Pepper 0.5%,43,0.0012,0.999251
+Common redstart bird garden,LSB+Hamming74,Salt & Pepper 0.5%,44,0.004,0.997501
+Common redstart bird garden,LSB+Hamming74,Salt & Pepper 0.5%,45,0.0008,0.999501
+Common redstart bird garden,LSB+Hamming74,Salt & Pepper 0.5%,46,0.004,0.997501
+Common redstart bird garden,LSB+Hamming74,Salt & Pepper 1.0%,42,0.004,0.997501
+Common redstart bird garden,LSB+Hamming74,Salt & Pepper 1.0%,43,0.004,0.997501
+Common redstart bird garden,LSB+Hamming74,Salt & Pepper 1.0%,44,0.0092,0.994243
+Common redstart bird garden,LSB+Hamming74,Salt & Pepper 1.0%,45,0.0056,0.996501
+Common redstart bird garden,LSB+Hamming74,Salt & Pepper 1.0%,46,0.0084,0.994744
+Common redstart bird garden,LSB+Hamming74,Gaussian sigma=1.0,42,0.5044,0.627927
+Common redstart bird garden,LSB+Hamming74,Gaussian sigma=1.0,43,0.4996,0.632373
+Common redstart bird garden,LSB+Hamming74,Gaussian sigma=1.0,44,0.4884,0.643167
+Common redstart bird garden,LSB+Hamming74,Gaussian sigma=1.0,45,0.4964,0.634068
+Common redstart bird garden,LSB+Hamming74,Gaussian sigma=1.0,46,0.496,0.635905
+Common redstart bird garden,LSB+Hamming74,JPEG Q=90,42,0.5036,0.62983

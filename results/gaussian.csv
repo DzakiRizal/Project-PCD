@@ -1,0 +1,4 @@
+sigma,lsb_flip_theory,lsb_flip_empirical,lsb_ber,hamming_ber_empirical,hamming_ber_theory
+0.5,0.314611,0.313912,0.313912,0.339462,0.3381
+1.0,0.495422,0.494185,0.494185,0.496292,0.496566
+2.0,0.5,0.499133,0.499133,0.500159,0.5
