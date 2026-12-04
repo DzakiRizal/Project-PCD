@@ -1,0 +1,9 @@
+[project]
+name = "lsb-hamming-watermarking"
+version = "1.0.0"
+description = "Digital image watermarking with LSB and Hamming (7,4) error correction"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
