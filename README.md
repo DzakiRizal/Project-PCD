@@ -8,7 +8,7 @@ Proyek mata kuliah Pengolahan Citra Digital. Metode *least significant bit* (LSB
 
 **Ekstraksi:** baca LSB → dekoding sindrom (koreksi 1 bit per blok 7 bit) → susun kembali label.
 
-![Diagram metode](results/figures/fig1_diagram_metode.png)
+![Diagram metode](results/figures/fig1_diagram_metode.jpeg)
 
 Eksperimen mereplikasi pengaturan penelitian acuan: sembilan citra host dengan resolusi dan ukuran label (50×50, 80×80, 124×124) yang sama, tujuh skenario serangan, masing-masing diulang dengan lima seed.
 

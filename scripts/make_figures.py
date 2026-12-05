@@ -11,7 +11,6 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
-from matplotlib.patches import FancyArrowPatch, FancyBboxPatch
 from PIL import Image
 
 from watermarking import metrics, theory
@@ -50,44 +49,6 @@ def style() -> None:
 def read(name: str) -> list[dict]:
     with (RESULTS / name).open(encoding="utf-8") as f:
         return list(csv.DictReader(f))
-
-
-def fig_block_diagram(out: Path) -> None:
-    fig, ax = plt.subplots(figsize=(COL_W, 2.2))
-    ax.set_xlim(0, 100)
-    ax.set_ylim(0, 60)
-    ax.axis("off")
-
-    def box(x, y, w, h, text, fc):
-        ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0.4,rounding_size=1.5",
-                                    fc=fc, ec="#334155", lw=0.6))
-        ax.text(x + w / 2, y + h / 2, text, ha="center", va="center", fontsize=5.7, linespacing=1.1)
-
-    def arrow(x1, y1, x2, y2):
-        ax.add_patch(FancyArrowPatch((x1, y1), (x2, y2), arrowstyle="-|>", mutation_scale=6, lw=0.6, color="#334155"))
-
-    w, h, gap = 21.5, 15, 4.0
-    xs = [1 + i * (w + gap) for i in range(4)]
-    ax.text(1, 56.5, "(a) Penyisipan", fontsize=7, fontweight="bold")
-    emb = ["Label biner\n$N\\times N$", "Aliran bit\n$N^2$ bit", "Encoder\nHamming (7,4)\n$\\mathbf{x}=\\mathbf{m}\\mathbf{G}$",
-           "Penyisipan\nLSB kanal\nR, G, B"]
-    for i, t in enumerate(emb):
-        box(xs[i], 36, w, h, t, "#F1F5F9" if i != 2 else "#CCFBF1")
-        if i:
-            arrow(xs[i - 1] + w + 0.6, 43.5, xs[i] - 0.6, 43.5)
-    ax.text(xs[3] + w / 2, 31.0, "+ citra host $\\rightarrow$ stego", ha="center", fontsize=5.6, style="italic", color="#475569")
-
-    ax.text(1, 26.0, "(b) Ekstraksi", fontsize=7, fontweight="bold")
-    ext = ["Stego-image\n(terserang)", "Ekstraksi\nbit LSB", "Decoder\nsindrom\n$\\mathbf{s}=\\mathbf{r}\\mathbf{H}^T$",
-           "Rekonstruksi\nlabel $N\\times N$"]
-    for i, t in enumerate(ext):
-        box(xs[i], 6, w, h, t, "#F1F5F9" if i != 2 else "#CCFBF1")
-        if i:
-            arrow(xs[i - 1] + w + 0.6, 13.5, xs[i] - 0.6, 13.5)
-    ax.text(50, 0.3, "Blok berwarna = tahap tambahan terhadap metode LSB Setiawati dkk.",
-            ha="center", fontsize=5.8, style="italic", color="#475569")
-    fig.savefig(out)
-    plt.close(fig)
 
 
 def fig_psnr(out: Path) -> None:
@@ -259,13 +220,12 @@ def main() -> None:
     style()
     FIG_DIR.mkdir(parents=True, exist_ok=True)
     summary = json.loads((RESULTS / "summary.json").read_text(encoding="utf-8"))
-    fig_block_diagram(FIG_DIR / "fig1_diagram_metode.png")
     fig_psnr(FIG_DIR / "fig2_psnr_replikasi.png")
     fig_host_images(FIG_DIR / "fig3_citra_sebelum_sesudah.png")
     fig_visual(FIG_DIR / "fig4_visual_ekstraksi.png")
     fig_ber_curve(FIG_DIR / "fig5_ber_teori_empiris.png", summary)
     fig_block_errors(FIG_DIR / "fig6_error_per_blok.png")
-    print("Generated 6 IEEE figures in", FIG_DIR)
+    print("Generated 5 IEEE figures in", FIG_DIR)
 
 
 if __name__ == "__main__":

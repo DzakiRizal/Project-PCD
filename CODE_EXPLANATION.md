@@ -119,7 +119,6 @@ Modul ini berisi model matematis yang dipakai untuk menjelaskan hasil eksperimen
 
 * **`matplotlib.use("Agg")`:** Backend non-interaktif sehingga grafik langsung disimpan sebagai PNG tanpa membuka jendela GUI.
 * **`style()`:** Gaya grafik untuk naskah format IEEE: font Times New Roman 8 pt, lebar satu kolom 3,5 inci, resolusi 600 DPI, dengan palet `#475569` (LSB Murni) dan `#0F766E` (LSB + Hamming 7,4).
-* **`fig_block_diagram()`:** Diagram alur penyisipan dan ekstraksi, digambar dengan `FancyBboxPatch` dan `FancyArrowPatch`.
 * **`fig_psnr()`:** Grafik batang horizontal PSNR per citra: nilai penelitian acuan, replikasi LSB, dan LSB + Hamming.
 * **`fig_host_images()`:** Grid 2 × 3 citra host sebelum dan sesudah penyisipan: host asli, stego-image LSB dan LSB + Hamming beserta PSNR-nya, peta piksel yang berubah (dihitung dengan `np.any(host != stego, axis=2)`), serta stego-image setelah salt & pepper dan JPEG beserta BER watermark hasil ekstraksinya.
 * **`fig_visual()`:** Grid 2 × 5 watermark asli dan hasil ekstraksi pada beberapa serangan. Parameter `interpolation="nearest"` wajib pada `imshow()` agar piksel biner tampil tajam.
