@@ -1,0 +1,57 @@
+{
+  "imperceptibility": {
+    "LSB": {
+      "psnr_db": [
+        69.955544,
+        3.538361
+      ],
+      "psnr_theory_db": [
+        69.905567,
+        3.542413
+      ],
+      "ssim": [
+        0.999974,
+        3.3e-05
+      ],
+      "capacity_used_pct": [
+        1.731011,
+        1.192572
+      ],
+      "mse": [
+        0.008545,
+        0.005869
+      ]
+    },
+    "LSB+Hamming74": {
+      "psnr_db": [
+        67.491978,
+        3.557261
+      ],
+      "psnr_theory_db": [
+        67.475211,
+        3.542396
+      ],
+      "ssim": [
+        0.999927,
+        7.8e-05
+      ],
+      "capacity_used_pct": [
+        3.0293,
+        2.086993
+      ],
+      "mse": [
+        0.015106,
+        0.010403
+      ]
+    },
+    "Setiawati_reported_psnr_mean": 65.0333,
+    "delta_psnr_measured_mean": 2.4636,
+    "delta_psnr_theory": 2.4304,
+    "max_abs_psnr_error_vs_theory": 0.223
+  },
+  "bitflip_theory": {
+    "crossover_p": 0.2113,
+    "max_p_for_ber_1pct_hamming": 0.0351,
+    "max_p_for_ber_0.1pct_hamming": 0.0107
+  }
+}

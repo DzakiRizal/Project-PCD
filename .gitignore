@@ -1,9 +1,22 @@
+# Dataset Kaggle (unduh sendiri, lihat README)
 archive/
+
+# Bahan lokal: artikel dan PDF referensi (tidak dipublikasikan)
+paper/
+references/
+*.docx
+*.pdf
+
+# Python
 __pycache__/
 *.py[cod]
-outputs/.mplcache/
+.pytest_cache/
 .venv/
 venv/
+
+# Editor / OS
+.vscode/
+.idea/
 ~$*
 .DS_Store
 Thumbs.db
